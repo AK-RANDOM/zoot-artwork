@@ -114,11 +114,6 @@ await Promise.all(Array.from({ length: 8 }, async () => {
       const hash = sha256(bytes), objectPath = `objects/${hash.slice(0, 2)}/${hash}.png`
       await fs.mkdir(dirname(join(store, objectPath)), { recursive: true })
       await fs.writeFile(join(store, objectPath), bytes)
-      // Stable owned aliases also support persisted historical image URLs and direct <img> consumers.
-      const alias = join(store, 'images', job.key)
-      if (!resolve(alias).startsWith(resolve(store, 'images') + (process.platform === 'win32' ? '\\' : '/'))) throw new Error('Invalid mirror path')
-      await fs.mkdir(dirname(alias), { recursive: true })
-      await fs.writeFile(alias, bytes)
       assets[job.key] = old?.sha256 === hash ? old : { sha256: hash, bytes: bytes.length, path: objectPath, source: job.source, ...(job.gitBlob ? { gitBlob: job.gitBlob } : {}) }
     }
     if (++completed % 200 === 0) console.log(`${completed}/${unique.length}: ${downloaded} downloaded, ${reused} reused`)

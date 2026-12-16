@@ -4,7 +4,7 @@ Owned image mirror for [Zoot Randomizer](https://github.com/AK-RANDOM/zoot-rando
 
 Includes operator/default/skin avatars and portraits, account profile avatars, class/subclass/faction icons, Integrated Strategies squad and voucher artwork, and temporary-recruit artwork. Locally shipped UI artwork/fonts remain in the application repository.
 
-`manifest.json` maps stable logical image names to immutable SHA-256 objects under `objects/`. `images/` provides compatibility aliases; identical files share Git blobs. Manifest records preserve upstream provenance. Objects and old valid entries are retained; the sync never deletes images just because upstream becomes unavailable. Clients validate manifest identity and downloaded PNG checksums before caching them. Changing one image does not invalidate unrelated content-addressed caches.
+`manifest.json` maps stable logical image names to immutable SHA-256 objects under `objects/`. Logical names remain case-sensitive in the manifest; only hexadecimal hashes become filesystem names, avoiding upstream filename collisions on Windows. Manifest records preserve upstream provenance. Objects and old valid entries are retained; the sync never deletes images just because upstream becomes unavailable. Clients validate manifest identity and downloaded PNG checksums before caching them. Changing one image does not invalidate unrelated content-addressed caches.
 
 ## Sync
 
@@ -16,7 +16,7 @@ To run locally with Node 24 and an application checkout:
 node --experimental-transform-types .github/scripts/sync.mts --store . --app <application-checkout>
 ```
 
-This prepares files locally; it never commits or pushes by itself. The workflow stages only `objects`, `images`, and `manifest.json`. The initial application integration requires one approved client/workflow upgrade. Subsequent runtime manifest refreshes can supply new images without an executable update.
+This prepares files locally; it never commits or pushes by itself. The workflow stages only `objects` and `manifest.json`. The initial application integration requires one approved client/workflow upgrade. Subsequent runtime manifest refreshes can supply new images without an executable update.
 
 ## Provenance
 
