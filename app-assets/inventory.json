@@ -1,0 +1,140 @@
+[
+  {
+    "path": "class-icon/caster.png",
+    "sha256": "02e1bd3331dc25df6c79bb314cda0672d3caf6dc75c0f359e26e91d33f0d02cc",
+    "bytes": 453,
+    "source": "src/renderer/src/assets/class-icon/caster.png"
+  },
+  {
+    "path": "class-icon/defender.png",
+    "sha256": "c52f27dafa13a14a97fc7110bb914e2c4b1e3dad2359dda4ae6245f73f5d4b41",
+    "bytes": 516,
+    "source": "src/renderer/src/assets/class-icon/defender.png"
+  },
+  {
+    "path": "class-icon/guard.png",
+    "sha256": "b5618ec50ba248cc072709616b0e1f2877e50aadadfef171cdb61f2de9173574",
+    "bytes": 465,
+    "source": "src/renderer/src/assets/class-icon/guard.png"
+  },
+  {
+    "path": "class-icon/medic.png",
+    "sha256": "4422e23ff143a6146cedde1c7ba8c6c0c5b8f273b67f051b589d8113f85c05b3",
+    "bytes": 552,
+    "source": "src/renderer/src/assets/class-icon/medic.png"
+  },
+  {
+    "path": "class-icon/sniper.png",
+    "sha256": "9d141b1112156bc13b3f1351c36166a72d08eb7aabf1db7682b353c53bc832fc",
+    "bytes": 533,
+    "source": "src/renderer/src/assets/class-icon/sniper.png"
+  },
+  {
+    "path": "class-icon/specialist.png",
+    "sha256": "542d28811d10490c77f47f31112d0d96476f46fd2492e272aac852b0fcf3eb58",
+    "bytes": 285,
+    "source": "src/renderer/src/assets/class-icon/specialist.png"
+  },
+  {
+    "path": "class-icon/supporter.png",
+    "sha256": "5bab5bb83f0b5acfa4ffdec2e479848eeed4d5abfc00962ae530899a687063a8",
+    "bytes": 376,
+    "source": "src/renderer/src/assets/class-icon/supporter.png"
+  },
+  {
+    "path": "class-icon/vanguard.png",
+    "sha256": "c183aa1606b875f10da45b9f02b0c6410cd66199e079db727cab996d8e05c658",
+    "bytes": 368,
+    "source": "src/renderer/src/assets/class-icon/vanguard.png"
+  },
+  {
+    "path": "draft/forfeit-icon.png",
+    "sha256": "480f1da1f454ed609a0f308184659cb07dc3fa859c450ad71e1393f76259dd4f",
+    "bytes": 9271,
+    "source": "src/renderer/src/assets/draft/forfeit-icon.png"
+  },
+  {
+    "path": "draft/hold-icon.png",
+    "sha256": "592d98f1c67e53d53fd36f9a3c8c29215c1f7d28f71fcf8e7f019b3f9266dc4c",
+    "bytes": 10010,
+    "source": "src/renderer/src/assets/draft/hold-icon.png"
+  },
+  {
+    "path": "draft/locked-slot-icon.png",
+    "sha256": "ad6616442ed792f3f1bf7fc06630799944aa8ba0cfef818665c3c54edf9fa36d",
+    "bytes": 3638,
+    "source": "src/renderer/src/assets/draft/locked-slot-icon.png"
+  },
+  {
+    "path": "draft/open-slot-icon.png",
+    "sha256": "2a8860881a7111502750429bdd01564fc4ca7b62e291d80ea5680742ffbc3c4e",
+    "bytes": 7996,
+    "source": "src/renderer/src/assets/draft/open-slot-icon.png"
+  },
+  {
+    "path": "draft/overflow-slot-icon.png",
+    "sha256": "a6feec5d5c3cad1792ceab87b36eca9ca2ab716e93cfe7e4b877c7a3bef3b70e",
+    "bytes": 29213,
+    "source": "src/renderer/src/assets/draft/overflow-slot-icon.png"
+  },
+  {
+    "path": "elite-icon/compact/e0.webp",
+    "sha256": "7e3a8f9c68a0f605cea1c7cb7e9b94b2ceb3db21afe5072d42620978f1adf10a",
+    "bytes": 276,
+    "source": "src/renderer/src/assets/elite-icon/compact/e0.webp"
+  },
+  {
+    "path": "elite-icon/compact/e1.webp",
+    "sha256": "366bb7e313707f72c796098832384d4d0b7795ba492b1da215ea918859dec129",
+    "bytes": 292,
+    "source": "src/renderer/src/assets/elite-icon/compact/e1.webp"
+  },
+  {
+    "path": "elite-icon/compact/e2.webp",
+    "sha256": "59b326bc01d004b18fe3ceb17b2b32554c58fe261b77303ae1b3b930b8336b84",
+    "bytes": 378,
+    "source": "src/renderer/src/assets/elite-icon/compact/e2.webp"
+  },
+  {
+    "path": "elite-icon/compact/unavailable.webp",
+    "sha256": "0925f22d128b9719194c72febb58a8fe3b57d2c271c76b84f6097848d438043c",
+    "bytes": 232,
+    "source": "src/renderer/src/assets/elite-icon/compact/unavailable.webp"
+  },
+  {
+    "path": "elite-icon/e0.webp",
+    "sha256": "4cd697e34780ed02f6657039eb239c169311150bf777336437be8269bf072577",
+    "bytes": 460,
+    "source": "src/renderer/src/assets/elite-icon/e0.webp"
+  },
+  {
+    "path": "elite-icon/e1.webp",
+    "sha256": "00c07b56001401db86d34fb942c8b13e7bea9a0ee00906e36c37671f826ffcb2",
+    "bytes": 438,
+    "source": "src/renderer/src/assets/elite-icon/e1.webp"
+  },
+  {
+    "path": "elite-icon/e2.webp",
+    "sha256": "c4000e449adb62e60560a52b9c7e9e9d9b11447bae5e2f6afa770d40618bbded",
+    "bytes": 618,
+    "source": "src/renderer/src/assets/elite-icon/e2.webp"
+  },
+  {
+    "path": "elite-icon/unavailable.webp",
+    "sha256": "fe0bb692e06b08a4d582e56cbaa163b9c36b8191470b0f6237cd107e0c184613",
+    "bytes": 594,
+    "source": "src/renderer/src/assets/elite-icon/unavailable.webp"
+  },
+  {
+    "path": "hope.webp",
+    "sha256": "5d89b5fdbc21a71677f4c8e7314f3be7970e7e973bd233ce35de100145a5f615",
+    "bytes": 350,
+    "source": "src/renderer/src/assets/hope.webp"
+  },
+  {
+    "path": "zoot.png",
+    "sha256": "55a2f544d3798817c4ef998a817ca079d84973fa1d3f42f2e435e556b0616d2b",
+    "bytes": 123889,
+    "source": "src/renderer/src/assets/zoot.png"
+  }
+]

@@ -2,7 +2,7 @@
 
 Owned image mirror for [Zoot Randomizer](https://github.com/AK-RANDOM/zoot-randomizer-arknights). The app fetches images from this repository on demand, rather than depending on upstream repositories at runtime.
 
-Includes operator/default/skin avatars and portraits, account profile avatars, class/subclass/faction icons, Integrated Strategies squad and voucher artwork, and temporary-recruit artwork. Locally shipped UI artwork/fonts remain in the application repository.
+Includes operator/default/skin avatars and portraits, account profile avatars, class/subclass/faction icons, Integrated Strategies squad and voucher artwork, and temporary-recruit artwork. `app-assets/` also archives the locally bundled branding, Hope, promotion, and Draft icons; the app continues bundling those local images. Fonts remain in the application repository.
 
 **[Browse all artwork by operator and category →](BROWSE.md)**
 
@@ -11,6 +11,7 @@ operators/               Default operator avatars and portraits, grouped by name
 skins/                   Skin images, grouped by operator and skin name
 integrated-strategies/   Named IS themes, squads, vouchers, and temporary recruits
 account-avatars/         Account profile images
+app-assets/              Bundled app branding and interface artwork
 ui/                      Class, subclass, and faction icons
 other-art/               Additional source artwork retained for future app data
 ```

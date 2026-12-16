@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process'
 import { readFile, writeFile } from 'node:fs/promises'
 
 const git = (args: string[]) => execFileSync('git', args, { encoding: 'utf8', windowsHide: true }).trim()
-const paths = ['operators', 'skins', 'integrated-strategies', 'account-avatars', 'ui', 'other-art', 'BROWSE.md', 'manifest.json']
+const paths = ['operators', 'skins', 'integrated-strategies', 'account-avatars', 'app-assets', 'ui', 'other-art', 'BROWSE.md', 'manifest.json']
 git(['add', '--', ...paths])
 const changed = git(['diff', '--cached', '--name-only']).split('\n').filter(Boolean)
 if (changed.some(path => !paths.some(allowed => path === allowed || path.startsWith(allowed + '/')))) throw new Error('Unexpected staged source changes')

@@ -202,13 +202,35 @@ await fs.writeFile(join(store, 'manifest.json'), JSON.stringify(JSON.parse(canon
 const encodePath = (path: string) => path.split('/').map(encodeURIComponent).join('/')
 const counts = new Map<string, number>()
 for (const entry of Object.values(assets)) counts.set(entry.path.split('/')[0], (counts.get(entry.path.split('/')[0]) ?? 0) + 1)
+// These images stay bundled in the app; keep readable copies here as a complete owned archive.
+let bundledImages = 0
+const bundledInventory: Array<{ path: string; sha256: string; bytes: number; source: string }> = []
+async function copyBundledImages(directory: string, relative = ''): Promise<void> {
+  for (const item of await fs.readdir(directory, { withFileTypes: true })) {
+    const path = relative ? `${relative}/${item.name}` : item.name
+    if (item.isDirectory()) { await copyBundledImages(join(directory, item.name), path); continue }
+    if (!/\.(png|webp)$/i.test(item.name)) continue
+    const bytes = await fs.readFile(join(directory, item.name))
+    if (item.name.endsWith('.png') ? !validArtworkPng(bytes) : bytes.toString('ascii', 0, 4) !== 'RIFF' || bytes.toString('ascii', 8, 12) !== 'WEBP') throw new Error(`Invalid bundled app image ${path}`)
+    const destination = join(store, 'app-assets', path)
+    await fs.mkdir(dirname(destination), { recursive: true })
+    await fs.writeFile(destination, bytes)
+    bundledInventory.push({ path, sha256: sha256(bytes), bytes: bytes.length, source: `src/renderer/src/assets/${path}` })
+    bundledImages++
+  }
+}
+await copyBundledImages(join(appRoot, 'src/renderer/src/assets'))
+await fs.writeFile(join(store, 'app-assets', 'inventory.json'), JSON.stringify(bundledInventory.sort((a, b) => a.path < b.path ? -1 : 1), null, 2) + '\n')
+counts.set('app-assets', bundledImages)
 const browse = ['# Browse the artwork', '', 'Images use readable folders and names. Checksums live in the manifest, not the filenames.', '', '| Collection | Images |', '| --- | ---: |', ...[...counts].sort().map(([folder, count]) => `| [${folder}](${folder}/) | ${count} |`), '', '## Operators', '', '| Operator | Default artwork | Skins |', '| --- | --- | --- |']
 const allIds = [...new Set(Object.keys(assets).flatMap(key => key.match(/\/(char_\d+_[a-z0-9]+)/i)?.[1] ?? []))].sort((a, b) => (operators.get(a)?.name ?? a).localeCompare(operators.get(b)?.name ?? b))
 for (const id of allIds) {
   const op = operators.get(id), folder = operatorFolder(id)
-  const defaults = Object.values(assets).filter(entry => entry.path.startsWith(`operators/${folder}/`)).length
-  const skins = Object.values(assets).filter(entry => entry.path.startsWith(`skins/${folder}/`)).length
-  if (defaults || skins) browse.push(`| ${op?.name ?? id} | ${defaults ? `[${defaults} images](${encodePath('operators/' + folder)}/)` : '—'} | ${skins ? `[${skins} images](${encodePath('skins/' + folder)}/)` : '—'} |`)
+  const related = Object.entries(assets).filter(([key]) => key.match(/\/(char_\d+_[a-z0-9]+)/i)?.[1] === id).map(([, entry]) => entry)
+  const defaults = related.filter(entry => entry.path.startsWith('operators/'))
+  const skins = related.filter(entry => entry.path.startsWith('skins/'))
+  const link = (entries: Entry[]) => entries.length ? `[${entries.length} images](${encodePath(entries[0].path.split('/').slice(0,2).join('/'))}/)` : '—'
+  if (defaults.length || skins.length) browse.push(`| ${op?.name ?? id} | ${link(defaults)} | ${link(skins)} |`)
 }
 await fs.writeFile(join(store, 'BROWSE.md'), browse.join('\n') + '\n')
 const report = { manifestId, images: Object.keys(assets).length, downloaded, reused, unavailable: missing }

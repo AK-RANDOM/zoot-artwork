@@ -5,6 +5,7 @@ Images use readable folders and names. Checksums live in the manifest, not the f
 | Collection | Images |
 | --- | ---: |
 | [account-avatars](account-avatars/) | 205 |
+| [app-assets](app-assets/) | 23 |
 | [integrated-strategies](integrated-strategies/) | 169 |
 | [operators](operators/) | 1793 |
 | [other-art](other-art/) | 860 |
