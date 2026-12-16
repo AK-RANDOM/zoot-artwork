@@ -13,16 +13,17 @@ integrated-strategies/   Named IS themes, squads, vouchers, and temporary recrui
 account-avatars/         Account profile images
 app-assets/              Bundled app branding and interface artwork
 ui/                      Class, subclass, and faction icons
-other-art/               Additional source artwork retained for future app data
 ```
 
-Open any folder to view ordinary named PNG files. Only a few colliding source variants need a short suffix. The browse index links operators to their default art and skins.
+Operator folders preserve names such as `Kal'tsit Esperanta` and `Amiya (Guard)`. Defaults use `portrait_e0.png`, `avatar_e0.png`, and the available e1/e2 phases. E0/E1 requests sharing one art resolve to the same file. Skin names are lowercase with underscores, for example `portrait_the_legend_seeker.png`; explicitly declared second art uses `portrait_the_legend_seeker#2.png`. Avatars follow the same rule. Non-English names remain readable when no English name exists.
 
-`manifest.json` is the readable inventory for the app; `current.json` selects a validated Git snapshot. Clients request named files from that exact snapshot, so updates cannot change images underneath an older manifest. Checksums remain in the inventory and client cache rather than becoming the artwork filenames. Old valid entries are retained when an upstream image disappears.
+Only roster/default/skin references used by the app are selected, including source-declared alternate art for those skins. NPCs, unrelated source images and excluded IS recruits are not imported. The browse index links every operator to all of their artwork.
+
+`manifest.json` is the readable inventory for the app; `current.json` selects a validated Git snapshot. Clients request named files from that exact snapshot, so updates cannot change images underneath an older manifest. Checksums remain in the inventory and client cache rather than becoming the artwork filenames. Removed app references are pruned from the current snapshot. A missing required image fails publication; previously published immutable snapshots remain available.
 
 ## Sync
 
-The scheduled workflow runs daily at **12:00 Asia/Jakarta** (05:00 UTC), with manual dispatch available. It imports public images using current immutable source revisions and the application's current IS catalog. All PNG chunks/CRCs, byte limits, and source Git blob IDs (where available) are checked before publication. Failed downloads/invalid PNGs fail the run without changing the published manifest. Only actual image/inventory changes produce commits. The application daily job waits for this workflow, then updates independent main/dev data selections after CI.
+The scheduled workflow runs daily at **12:00 Asia/Jakarta** (05:00 UTC), with manual dispatch available. It first builds and validates fresh metadata with the released main producer, then imports only referenced images using immutable source revisions and the application's current IS catalog. All PNG chunks/CRCs, byte limits, and source Git blob IDs (where available) are checked before publication. Failed downloads/invalid PNGs fail the run without changing the published manifest. Only actual image/inventory changes produce commits. The application daily job waits for this workflow, then updates independent main/dev data selections after CI.
 
 To run locally with Node 24 and an application checkout:
 

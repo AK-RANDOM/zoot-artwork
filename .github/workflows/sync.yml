@@ -1,7 +1,7 @@
 name: Sync app artwork
 on:
   schedule:
-    - cron: '0 5 * * *'
+    - cron: "0 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,10 +23,14 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+      - name: Validate artwork selection rules
+        run: node --experimental-transform-types --test .github/scripts/operator-layout.test.mts
+      - name: Prepare latest validated app metadata
+        run: node --experimental-transform-types .github/scripts/prepare-metadata.mts .tmp/application
       - name: Import and validate all app image categories
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node --experimental-transform-types .github/scripts/sync.mts --store . --app .tmp/application
+        run: node --experimental-transform-types .github/scripts/sync.mts --store . --app .tmp/application --dataset .tmp/application/.tmp/artwork-mirror/operators.json
       - name: Publish complete validated inventory
         run: |
           git config user.name github-actions[bot]
