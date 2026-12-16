@@ -2,6 +2,7 @@ import * as fs from 'node:fs/promises'
 import { join, resolve, dirname } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
+import { gunzipSync } from 'node:zlib'
 
 const args = process.argv.slice(2)
 const option = (key: string, fallback?: string) => args.includes(key) ? args[args.indexOf(key) + 1] : fallback
@@ -67,7 +68,7 @@ await Promise.all([
 ])
 const oldRoot = 'https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets/c0be4e4428f79c7e87c6889067a6906361ae979b/assets/torappu/dynamicassets'
 const newRoot = 'https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn'
-const catalog = JSON.parse(await fs.readFile(join(appRoot, 'src/shared/isOpeningCatalog.json'), 'utf8')) as Array<{id: string; squads: Array<{id: string; artPath: string}>; voucherSets: Array<{id: string}>}>
+const catalog = JSON.parse(await fs.readFile(join(appRoot, 'src/shared/isOpeningCatalog.json'), 'utf8')) as Array<{id: string; name: string; number: number; squads: Array<{id: string; name: string; artPath: string}>; voucherSets: Array<{id: string; name: string}>}>
 const professions = ['all', 'pioneer', 'warrior', 'tank', 'sniper', 'caster', 'medic', 'support', 'special']
 for (const theme of catalog) {
   const root = ['rogue_5', 'rogue_6'].includes(theme.id) ? newRoot : oldRoot
@@ -79,7 +80,81 @@ for (const theme of catalog) {
 const registry = await fs.readFile(join(appRoot, 'src/shared/isOpeningTemporaryOperators.ts'), 'utf8')
 const ids = [...registry.matchAll(/^\s*\['(char_[a-z0-9_]+)'/gm)].map(match => match[1])
 for (const id of ids) for (const kind of ['avatar', 'portrait']) jobs.push({ key: `is/temporary/${kind}/${id}.png`, source: `${oldRoot}/arts/${kind === 'avatar' ? 'charavatars' : 'charportraits'}/${id}${kind === 'avatar' ? '' : '_1'}.png` })
-const unique = [...new Map(jobs.map(job => [job.key, job])).values()]
+// Names come from the released metadata selection, never from a development branch.
+let dataset: { operators: Array<{ id: string; name: string; skins?: Array<{id: string; avatarId?: string; portraitId: string; names: Record<string, string>; isDefault?: boolean}> }> }
+try { dataset = JSON.parse(await fs.readFile(join(appRoot, 'resources/bundled-data/operators/operators.json'), 'utf8')) }
+catch {
+  const pin = await fs.readFile(join(appRoot, 'src/shared/dataPackagePin.ts'), 'utf8')
+  const digest = pin.match(/packageId: 'sha256:([a-f0-9]{64})'/)?.[1]
+  const hash = pin.match(/artifactSha256: '([a-f0-9]{64})'/)?.[1]
+  if (!digest || !hash) throw new Error('Cannot read released metadata selection')
+  const response = await fetch(`https://raw.githubusercontent.com/AK-RANDOM/zoot-randomizer-arknights/codex/data-packages/packages/${digest}/package.json.gz`)
+  if (!response.ok) throw new Error('Released metadata labels unavailable')
+  const body = gunzipSync(new Uint8Array(await response.arrayBuffer()), { maxOutputLength: 16 * 1024 * 1024 })
+  if (sha256(body) !== hash) throw new Error('Released metadata label checksum mismatch')
+  dataset = JSON.parse(JSON.parse(body.toString('utf8')).files['operators.json'])
+}
+const slug = (text: string, max = 60) => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, max) || 'Unnamed'
+const operators = new Map(dataset.operators.map(op => [op.id, op]))
+const operatorFolder = (id: string) => operators.has(id) ? `${slug(operators.get(id)!.name, 28)}--${id}` : id
+const skinNames = new Map<string, string>()
+for (const op of dataset.operators) for (const skin of op.skins ?? []) if (!skin.isDefault) {
+  const name = skin.names.en ?? Object.values(skin.names)[0] ?? skin.id
+  for (const id of [skin.avatarId, skin.portraitId]) if (id) skinNames.set(id.toLowerCase(), name)
+}
+function readablePath(key: string): string {
+  const file = key.split('/').at(-1)!, stem = file.slice(0, -4)
+  if (key.startsWith('avatar/') || key.startsWith('portrait/')) {
+    const kind = key.startsWith('avatar/') ? 'avatar' : 'portrait'
+    const id = stem.match(/^(char_\d+_[a-z0-9]+)/i)?.[1]
+    if (!id) return `other-art/${kind}s/${file}`
+    const suffix = stem.slice(id.length).replace(/^_/, '')
+    const skinName = skinNames.get(stem.toLowerCase())
+    if (skinName || (suffix && !/^[12]\+?$/.test(suffix)))
+      return `skins/${operatorFolder(id)}/${slug(skinName ?? suffix, 48)}/${kind}.png`
+    return `operators/${operatorFolder(id)}/${kind}s/${suffix ? 'promotion-' + slug(suffix.replace('+', '-plus')) : 'default'}.png`
+  }
+  if (key.startsWith('profile/')) return `account-avatars/${file}`
+  if (key.startsWith('class-icons/')) return `ui/classes/${file}`
+  if (key.startsWith('subclass-icons/')) return `ui/subclasses/${file}`
+  if (key.startsWith('faction-icons/')) return `ui/factions/${file}`
+  if (key.startsWith('is/squad/')) {
+    const theme = catalog.find(theme => theme.squads.some(squad => squad.id === stem))!
+    const squad = theme.squads.find(squad => squad.id === stem)!
+    return `integrated-strategies/IS${theme.number}-${slug(theme.name, 36)}/squads/${slug(squad.name, 40)}--${stem}.png`
+  }
+  if (key.startsWith('is/voucher/')) {
+    const theme = catalog.find(theme => stem.startsWith(theme.id + '_'))!
+    return `integrated-strategies/IS${theme.number}-${slug(theme.name, 36)}/vouchers/${stem.slice(theme.id.length + 1)}.png`
+  }
+  if (key.startsWith('is/voucher-set/')) {
+    const set = catalog.flatMap(theme => theme.voucherSets).find(set => set.id === stem)
+    return `integrated-strategies/voucher-sets/${slug(set?.name ?? stem)}--${stem}.png`
+  }
+  if (key.startsWith('is/temporary/')) {
+    const kind = key.split('/')[2]
+    const name = [...registry.matchAll(/^\s*\['(char_[a-z0-9_]+)', '([^']+)'/gm)].find(match => match[1] === stem)?.[2] ?? stem
+    return `integrated-strategies/temporary-recruits/${slug(name)}--${stem}/${kind}.png`
+  }
+  throw new Error('Unmapped artwork category: ' + key)
+}
+const unique = [...new Map(jobs.map(job => [job.key, job])).values()].sort((a, b) => a.key < b.key ? -1 : 1)
+const paths = new Map<string, string>(), claimed = new Set<string>(), directoryCase = new Map<string, string>()
+for (const job of unique) {
+  let path = previous?.assets[job.key]?.path
+  if (!path || path.startsWith('objects/')) path = readablePath(job.key)
+  const parts = path.split('/')
+  for (let i = 0; i < parts.length - 1; i++) {
+    const prefix = parts.slice(0, i + 1).join('/')
+    const canonicalPrefix = directoryCase.get(prefix.toLowerCase()) ?? prefix
+    directoryCase.set(prefix.toLowerCase(), canonicalPrefix)
+    parts[i] = canonicalPrefix.split('/').at(-1)!
+  }
+  path = parts.join('/')
+  if (claimed.has(path.toLowerCase())) path = path.replace(/\.png$/, `--variant-${sha256(job.key).slice(0, 8)}.png`)
+  claimed.add(path.toLowerCase())
+  paths.set(job.key, path)
+}
 let next = 0, completed = 0
 console.log(`Importing/checking ${unique.length} images across all app categories.`)
 await Promise.all(Array.from({ length: 8 }, async () => {
@@ -111,10 +186,11 @@ await Promise.all(Array.from({ length: 8 }, async () => {
     if (!bytes) {
       if (!old) missing.push(job.key)
     } else {
-      const hash = sha256(bytes), objectPath = `objects/${hash.slice(0, 2)}/${hash}.png`
-      await fs.mkdir(dirname(join(store, objectPath)), { recursive: true })
-      await fs.writeFile(join(store, objectPath), bytes)
-      assets[job.key] = old?.sha256 === hash ? old : { sha256: hash, bytes: bytes.length, path: objectPath, source: job.source, ...(job.gitBlob ? { gitBlob: job.gitBlob } : {}) }
+      const hash = sha256(bytes), imagePath = paths.get(job.key)!
+      if (!resolve(store, imagePath).startsWith(store + (process.platform === 'win32' ? '\\' : '/'))) throw new Error('Invalid artwork output path')
+      await fs.mkdir(dirname(join(store, imagePath)), { recursive: true })
+      await fs.writeFile(join(store, imagePath), bytes)
+      assets[job.key] = old?.sha256 === hash && old.path === imagePath ? old : { sha256: hash, bytes: bytes.length, path: imagePath, source: job.source, ...(job.gitBlob ? { gitBlob: job.gitBlob } : {}) }
     }
     if (++completed % 200 === 0) console.log(`${completed}/${unique.length}: ${downloaded} downloaded, ${reused} reused`)
   }
@@ -122,7 +198,19 @@ await Promise.all(Array.from({ length: 8 }, async () => {
 const payload = { schemaVersion: 1 as const, assets }
 const manifestId = 'sha256:' + sha256(canonical(payload))
 const manifest: Manifest = { ...payload, manifestId, publishedAt: previous?.manifestId === manifestId ? previous.publishedAt : new Date().toISOString() }
-await fs.writeFile(join(store, 'manifest.json'), canonical(manifest))
+await fs.writeFile(join(store, 'manifest.json'), JSON.stringify(JSON.parse(canonical(manifest)), null, 2) + '\n')
+const encodePath = (path: string) => path.split('/').map(encodeURIComponent).join('/')
+const counts = new Map<string, number>()
+for (const entry of Object.values(assets)) counts.set(entry.path.split('/')[0], (counts.get(entry.path.split('/')[0]) ?? 0) + 1)
+const browse = ['# Browse the artwork', '', 'Images use readable folders and names. Checksums live in the manifest, not the filenames.', '', '| Collection | Images |', '| --- | ---: |', ...[...counts].sort().map(([folder, count]) => `| [${folder}](${folder}/) | ${count} |`), '', '## Operators', '', '| Operator | Default artwork | Skins |', '| --- | --- | --- |']
+const allIds = [...new Set(Object.keys(assets).flatMap(key => key.match(/\/(char_\d+_[a-z0-9]+)/i)?.[1] ?? []))].sort((a, b) => (operators.get(a)?.name ?? a).localeCompare(operators.get(b)?.name ?? b))
+for (const id of allIds) {
+  const op = operators.get(id), folder = operatorFolder(id)
+  const defaults = Object.values(assets).filter(entry => entry.path.startsWith(`operators/${folder}/`)).length
+  const skins = Object.values(assets).filter(entry => entry.path.startsWith(`skins/${folder}/`)).length
+  if (defaults || skins) browse.push(`| ${op?.name ?? id} | ${defaults ? `[${defaults} images](${encodePath('operators/' + folder)}/)` : '—'} | ${skins ? `[${skins} images](${encodePath('skins/' + folder)}/)` : '—'} |`)
+}
+await fs.writeFile(join(store, 'BROWSE.md'), browse.join('\n') + '\n')
 const report = { manifestId, images: Object.keys(assets).length, downloaded, reused, unavailable: missing }
 await fs.mkdir(join(appRoot, '.tmp/artwork-mirror'), { recursive: true })
 await fs.writeFile(join(appRoot, '.tmp/artwork-mirror/import-report.json'), JSON.stringify(report, null, 2))

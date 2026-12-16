@@ -1,10 +1,23 @@
-# Zoot artwork
+# Zoot artwork gallery
 
 Owned image mirror for [Zoot Randomizer](https://github.com/AK-RANDOM/zoot-randomizer-arknights). The app fetches images from this repository on demand, rather than depending on upstream repositories at runtime.
 
 Includes operator/default/skin avatars and portraits, account profile avatars, class/subclass/faction icons, Integrated Strategies squad and voucher artwork, and temporary-recruit artwork. Locally shipped UI artwork/fonts remain in the application repository.
 
-`manifest.json` maps stable logical image names to immutable SHA-256 objects under `objects/`. Logical names remain case-sensitive in the manifest; only hexadecimal hashes become filesystem names, avoiding upstream filename collisions on Windows. Manifest records preserve upstream provenance. Objects and old valid entries are retained; the sync never deletes images just because upstream becomes unavailable. Clients validate manifest identity and downloaded PNG checksums before caching them. Changing one image does not invalidate unrelated content-addressed caches.
+**[Browse all artwork by operator and category →](BROWSE.md)**
+
+```text
+operators/               Default operator avatars and portraits, grouped by name
+skins/                   Skin images, grouped by operator and skin name
+integrated-strategies/   Named IS themes, squads, vouchers, and temporary recruits
+account-avatars/         Account profile images
+ui/                      Class, subclass, and faction icons
+other-art/               Additional source artwork retained for future app data
+```
+
+Open any folder to view ordinary named PNG files. Only a few colliding source variants need a short suffix. The browse index links operators to their default art and skins.
+
+`manifest.json` is the readable inventory for the app; `current.json` selects a validated Git snapshot. Clients request named files from that exact snapshot, so updates cannot change images underneath an older manifest. Checksums remain in the inventory and client cache rather than becoming the artwork filenames. Old valid entries are retained when an upstream image disappears.
 
 ## Sync
 
@@ -16,7 +29,7 @@ To run locally with Node 24 and an application checkout:
 node --experimental-transform-types .github/scripts/sync.mts --store . --app <application-checkout>
 ```
 
-This prepares files locally; it never commits or pushes by itself. The workflow stages only `objects` and `manifest.json`. The initial application integration requires one approved client/workflow upgrade. Subsequent runtime manifest refreshes can supply new images without an executable update.
+This prepares files locally; it never commits or pushes by itself. The publisher commits only the readable image collections and inventory, then advances `current.json` to that validated snapshot. The initial application integration requires one approved client/workflow upgrade. Subsequent runtime manifest refreshes can supply new images without an executable update.
 
 ## Provenance
 
