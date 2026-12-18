@@ -43,3 +43,7 @@ Public input repositories:
 - [ArknightsAssets/ArknightsAssets](https://github.com/ArknightsAssets/ArknightsAssets) and [ArknightsAssets/ArknightsAssets2](https://github.com/ArknightsAssets/ArknightsAssets2): IS squad/voucher/temporary-recruit artwork at the app's selected revisions.
 
 Arknights and its artwork belong to their respective rights holders. This repository does not claim ownership of mirrored game artwork or relicense it. See the per-file source URLs in the manifest and the upstream repositories for their notices. The mirror remains dependent on GitHub hosting; keep a separate backup for recovery.
+
+## Stage maps and enemies
+
+The [stage and enemy reference library](STAGE-ENEMY.md) contains all 3,254 map PNGs and 1,874 enemy PNGs available in the pinned upstream snapshot, with browse indexes, source URLs, dimensions and verified checksums.
