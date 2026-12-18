@@ -55,14 +55,18 @@ const missing: string[] = [];
 let downloaded = 0,
   reused = 0;
 async function json(url: string) {
+  const authenticated =
+    !!process.env["GH_TOKEN"] &&
+    new URL(url).origin === "https://api.github.com";
   const response = await fetch(url, {
     headers: {
       "User-Agent": "zoot-artwork-importer",
-      ...(process.env["GH_TOKEN"]
+      ...(authenticated
         ? { Authorization: `Bearer ${process.env["GH_TOKEN"]}` }
         : {}),
     },
     signal: AbortSignal.timeout(60_000),
+    redirect: authenticated ? "error" : "follow",
   });
   if (!response.ok) throw new Error(`${response.status}: ${url}`);
   return response.json();
