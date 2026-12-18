@@ -23,7 +23,7 @@ Only roster/default/skin references used by the app are selected, including sour
 
 ## Sync
 
-The scheduled workflow runs daily at **12:00 Asia/Jakarta** (05:00 UTC), with manual dispatch available. It first builds and validates fresh metadata with the released main producer, then imports only referenced images using immutable source revisions and the application's current IS catalog. All PNG chunks/CRCs, byte limits, and source Git blob IDs (where available) are checked before publication. Failed downloads/invalid PNGs fail the run without changing the published manifest. Only actual image/inventory changes produce commits. The application daily job waits for this workflow, then updates independent main/dev data selections after CI.
+The primary scheduled workflow runs daily at **12:00 Asia/Jakarta** (05:00 UTC), with a **12:17** catch-up trigger and manual dispatch available. The built-in job token is available during metadata preparation as well as image import/publication, so the app producer can authenticate GitHub API source lookups. It first builds and validates fresh metadata with the released main producer, then imports only referenced images using immutable source revisions and the application's current IS catalog. All PNG chunks/CRCs, byte limits, and source Git blob IDs (where available) are checked before publication. Failed downloads/invalid PNGs fail the run without changing the published manifest. Only actual image/inventory changes produce commits. The application daily job waits for this workflow, then updates independent main/dev data selections after CI.
 
 To run locally with Node 24 and an application checkout:
 
