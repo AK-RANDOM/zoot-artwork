@@ -6,7 +6,7 @@
       "stage": "10-12",
       "mode": "Adverse",
       "stageKey": "caf52b255a3fa523b96e6fcc",
-      "path": "maps/main_10-11.webp",
+      "path": "maps/10-12 - At Vendetta's Close.webp",
       "sha256": "c9f7507860baa14588c48a8486c614c8e7f3bfeef2a4bfa85bba44a5f0640720",
       "source": {
         "provider": "Closure Wiki",
@@ -21,7 +21,7 @@
       "stage": "RI-EX-7",
       "mode": "Challenge",
       "stageKey": "22f7762f45953fdbe1ea2cb7",
-      "path": "maps/act12d0_ex07.webp",
+      "path": "maps/RI-EX-7 - Soft Terrain.webp",
       "sha256": "593622432f048591fbd9752172d482e1252df03312312d6412cadd917e44c8ff",
       "source": {
         "provider": "Closure Wiki",
@@ -36,7 +36,7 @@
       "stage": "9-6",
       "mode": "Adverse",
       "stageKey": "85d1a2820c57b54b3deab11b",
-      "path": "maps/main_09-05.webp",
+      "path": "maps/9-6 - Dublinn.webp",
       "sha256": "6e64c7dd94a8f7a65b50533f9589a448e2eec84ae659e9a8688cb0bb173c0bc0",
       "source": {
         "provider": "Closure Wiki",
@@ -51,7 +51,7 @@
       "stage": "OF-8",
       "mode": "Normal",
       "stageKey": "84042c6371a8d33cbccaa247",
-      "path": "maps/a003_08.webp",
+      "path": "maps/OF-8 - Siesta Rhapsody.webp",
       "sha256": "00aac14fcad04a9ed3da6fe540f3fc8da0036ae4e828fd5e26ad7897099b0ed5",
       "source": {
         "provider": "Closure Wiki",
@@ -66,7 +66,7 @@
       "stage": "DM-EX-5",
       "mode": "Challenge",
       "stageKey": "f78bc8f5492e8870a3f6f8fb",
-      "path": "maps/act9d0_ex05.webp",
+      "path": "maps/DM-EX-5 - War Preparations.webp",
       "sha256": "f1cdcddfec909e868884a9424138e6f4e9c5c7a52d8c3b1dd05c877797c2fb3a",
       "source": {
         "provider": "Closure Wiki",
@@ -81,7 +81,7 @@
       "stage": "MN-EX-2",
       "mode": "Challenge",
       "stageKey": "168992f23bef0d60f1a31246",
-      "path": "maps/act13d5_ex02.webp",
+      "path": "maps/MN-EX-2 - Symmetrical Glaciers.webp",
       "sha256": "dcdca5402683f414366d7408b3bc099fc0525fb2ad7553fe715e259f46631f6a",
       "source": {
         "provider": "Closure Wiki",
@@ -96,7 +96,7 @@
       "stage": "MN-8",
       "mode": "Normal",
       "stageKey": "3e7d3702100b527082a19b24",
-      "path": "maps/act13d5_08.webp",
+      "path": "maps/MN-8 - General Chamber of Commerce.webp",
       "sha256": "932f23e32fff6118b0d6985b0ad909f0f205c14a784e5fb55596ba65fba7456e",
       "source": {
         "provider": "Closure Wiki",
@@ -111,7 +111,7 @@
       "stage": "OF-EX4",
       "mode": "Challenge",
       "stageKey": "72bbe24563ef66372c822f65",
-      "path": "maps/a003_ex04.webp",
+      "path": "maps/OF-EX4 - Getting Better.webp",
       "sha256": "daa409539c87df859673f7c059606e6af64846129eca7108d3a26ccd4bfaa6e0",
       "source": {
         "provider": "Closure Wiki",
@@ -126,7 +126,7 @@
       "stage": "11-18",
       "mode": "Adverse",
       "stageKey": "e4c0acc0e4f9d33555064bf5",
-      "path": "maps/main_11-16.webp",
+      "path": "maps/11-18 - This is Not What I Wished.webp",
       "sha256": "08ba67528df2b6cc88cc0fe1ec39d7d537e42efab8c2d02900f59298f54e8c2c",
       "source": {
         "provider": "Closure Wiki",
@@ -141,7 +141,7 @@
       "stage": "TW-8",
       "mode": "Normal",
       "stageKey": "71fcab529d390da54c388638",
-      "path": "maps/act11d0_08.webp",
+      "path": "maps/TW-8 - Sinking Moonlight.webp",
       "sha256": "2f0314def83ce4a1ede131edce34dafacf25e872648caa379a3cc0236add1472",
       "source": {
         "provider": "Closure Wiki",
@@ -156,7 +156,7 @@
       "stage": "9-13",
       "mode": "Adverse",
       "stageKey": "0e006548328523dc7ee5ba4d",
-      "path": "maps/main_09-11.webp",
+      "path": "maps/9-13 - Battlefield Rescue.webp",
       "sha256": "b603f873c5e4d7c5de0ea2c9bbfe2896460af71b7aae2c1d9e08ddf5e2638b34",
       "source": {
         "provider": "Closure Wiki",
@@ -171,7 +171,7 @@
       "stage": "CB-10",
       "mode": "Normal",
       "stageKey": "89e6dd417b35eea17807967b",
-      "path": "maps/act5d0_10.webp",
+      "path": "maps/CB-10 - 1 - 11A.M.webp",
       "sha256": "fd9ec19f1bef4916301ee04d93063eaf29fd7d19ef4a29d9674978de565c45a0",
       "source": {
         "provider": "Closure Wiki",
@@ -186,7 +186,7 @@
       "stage": "10-2",
       "mode": "Adverse",
       "stageKey": "431e42463c222aae79daa45e",
-      "path": "maps/main_10-01.webp",
+      "path": "maps/10-2 - Raid Target.webp",
       "sha256": "4efe24c37cc7ba0da5a0e315aee0f141696c800ce25b5999f90053fd15fcd07f",
       "source": {
         "provider": "Closure Wiki",
@@ -201,7 +201,7 @@
       "stage": "SV-EX-5",
       "mode": "Challenge",
       "stageKey": "65e229f9359f34b56af229ea",
-      "path": "maps/act18d3_ex05.webp",
+      "path": "maps/SV-EX-5 - Genesis and Exodus.webp",
       "sha256": "398f7603668f5cdb835d594974e8b0fb7935b0f8964fd4f566b8c0d0ed58881d",
       "source": {
         "provider": "Closure Wiki",
@@ -216,7 +216,7 @@
       "stage": "12-14",
       "mode": "Adverse",
       "stageKey": "2ddaf70722eb2d05b12dcfe7",
-      "path": "maps/main_12-12.webp",
+      "path": "maps/12-14 - Ears Muffed.webp",
       "sha256": "e261f7c5aa65e1b8af2bb7e7f44269cf771f292901dcef51e4d0f21ca03699c1",
       "source": {
         "provider": "Closure Wiki",
@@ -231,7 +231,7 @@
       "stage": "RI-8",
       "mode": "Normal",
       "stageKey": "491770065e5bbfcda153c1dc",
-      "path": "maps/act12d0_08.webp",
+      "path": "maps/RI-8 - Gavial's Fist.webp",
       "sha256": "90654432b9b1d5407ba9daf356a5b5326e738ea1e6b005e958ce2d8274d84d9b",
       "source": {
         "provider": "Closure Wiki",
@@ -246,7 +246,7 @@
       "stage": "WR-EX-3",
       "mode": "Challenge",
       "stageKey": "38c59ba09508ed5adf3d7492",
-      "path": "maps/act16d5_ex03.webp",
+      "path": "maps/WR-EX-3 - The Art of Formation.webp",
       "sha256": "cdfd374226ac2660619c6c79f6184cfe4baa5ff053b29a4155cfa333059c884e",
       "source": {
         "provider": "Closure Wiki",
@@ -261,7 +261,7 @@
       "stage": "7-16",
       "mode": "Challenge",
       "stageKey": "a67a47b5177abf8eedd84708",
-      "path": "maps/main_07-14.webp",
+      "path": "maps/7-16 - Unrivaled.webp",
       "sha256": "755b0f44084ae820b16d35f3904a83684bcf4908f205ca220a974e833fc2cddb",
       "source": {
         "provider": "Closure Wiki",
@@ -276,7 +276,7 @@
       "stage": "CB-EX5",
       "mode": "Challenge",
       "stageKey": "300a86d201805def96debcad",
-      "path": "maps/act5d0_ex05.webp",
+      "path": "maps/CB-EX5 - Crossroads.webp",
       "sha256": "4ebda3fca3d51b5ea30f8447f6259bab21194b2f4a5f78d36b5bfc18c2e83e73",
       "source": {
         "provider": "Closure Wiki",
@@ -291,7 +291,7 @@
       "stage": "DM-8",
       "mode": "Normal",
       "stageKey": "b1c2baeabf3a64835a577767",
-      "path": "maps/act9d0_08.webp",
+      "path": "maps/DM-8 - Separated.webp",
       "sha256": "24da566350f54098fdb6914ff8e9354f486ab79ecbb7dc560542506dbc5b7301",
       "source": {
         "provider": "Closure Wiki",
@@ -306,7 +306,7 @@
       "stage": "MB-8",
       "mode": "Normal",
       "stageKey": "2b16a82c5c345c0d4207835a",
-      "path": "maps/act15d0_08.webp",
+      "path": "maps/MB-8 - Denouement.webp",
       "sha256": "c17f3e21a7a7d136259bae83b956be54fb53091953bd6fa7580480cd4286799f",
       "source": {
         "provider": "Closure Wiki",
@@ -321,7 +321,7 @@
       "stage": "9-5",
       "mode": "Adverse",
       "stageKey": "8d01b4bda83598829f1f7ed5",
-      "path": "maps/main_09-04.webp",
+      "path": "maps/9-5 - Critical Value.webp",
       "sha256": "6a8732a21f9f6f9bb00fbbd660f4ee394037961cea34cb80427c680f3ef37b3b",
       "source": {
         "provider": "Closure Wiki",
@@ -336,7 +336,7 @@
       "stage": "12-3",
       "mode": "Adverse",
       "stageKey": "ff86da0dacdae00cb397066e",
-      "path": "maps/main_12-02.webp",
+      "path": "maps/12-3 - Benevolent Betrayal.webp",
       "sha256": "f9e3fc2e2a3680f0c5c9025297539aabcca8ecc3abe25afc213c3e831968b623",
       "source": {
         "provider": "Closure Wiki",
@@ -351,7 +351,7 @@
       "stage": "DM-EX-2",
       "mode": "Challenge",
       "stageKey": "1b43c6345f88fcdb092a9d16",
-      "path": "maps/act9d0_ex02.webp",
+      "path": "maps/DM-EX-2 - Explosion.webp",
       "sha256": "12eb0bb02c7be877d3d3b1b95509003120bce42dae4edbe1d0e8608384a43893",
       "source": {
         "provider": "Closure Wiki",
@@ -366,7 +366,7 @@
       "stage": "NL-10",
       "mode": "Normal",
       "stageKey": "40b6aea594bc54da20f46fe6",
-      "path": "maps/act13side_10.webp",
+      "path": "maps/NL-10 - The Radiant Knight.webp",
       "sha256": "a9134c79fba1a864c6bf14ee8f58e17ed4dd6e839ec47cf6b860eaa85d859df9",
       "source": {
         "provider": "Closure Wiki",
@@ -381,7 +381,7 @@
       "stage": "H5-1",
       "mode": "H stage",
       "stageKey": "959ed4ee4e240fcb0e47cc85",
-      "path": "maps/hard_05-01.webp",
+      "path": "maps/H5-1 - Operation Inferno-1.webp",
       "sha256": "e1917f17a41c06ac2975820f57c1aee7f3bc982d9fc35c0c65944bd9bbcccd4d",
       "source": {
         "provider": "Closure Wiki",
@@ -396,7 +396,7 @@
       "stage": "BI-EX-6",
       "mode": "Challenge",
       "stageKey": "232fa3030ce2b1dd31ad75bb",
-      "path": "maps/act14side_ex06.webp",
+      "path": "maps/BI-EX-6 - Backward Pawn.webp",
       "sha256": "7bcaecb9adb33b72ddd591cc6082d930735071dd6ea203ec4213f286495b9388",
       "source": {
         "provider": "Closure Wiki",
@@ -411,7 +411,7 @@
       "stage": "GT-HX-3",
       "mode": "Challenge",
       "stageKey": "ba9ffe6c39c5f08350014768",
-      "path": "maps/a001_ex06.webp",
+      "path": "maps/GT-HX-3 - Once Upon a Time in the West.webp",
       "sha256": "0382c11f2d51ceeb993ac5b6c137e91603be939bfbd78edcc19989d60dbf7b30",
       "source": {
         "provider": "Closure Wiki",
@@ -426,7 +426,7 @@
       "stage": "MN-EX-5",
       "mode": "Challenge",
       "stageKey": "7ce4b18f6d4bbd313086e7d6",
-      "path": "maps/act13d5_ex05.webp",
+      "path": "maps/MN-EX-5 - Silent Chorus.webp",
       "sha256": "9bc3f3895407421a544f09fd322547e97ea44d244be63561625b3172353a5a2d",
       "source": {
         "provider": "Closure Wiki",
@@ -441,7 +441,7 @@
       "stage": "12-17",
       "mode": "Adverse",
       "stageKey": "b5c47e612db6716859f44f62",
-      "path": "maps/main_12-15.webp",
+      "path": "maps/12-17 - The Abandoned.webp",
       "sha256": "bf0720ebb48f8b77daedeffa3166c2e46ddb62c012a881bcb764d0de2e627bd4",
       "source": {
         "provider": "Closure Wiki",
@@ -456,7 +456,7 @@
       "stage": "7-18",
       "mode": "Normal",
       "stageKey": "e20f44f7aa886ebedee8ed38",
-      "path": "maps/main_07-16.webp",
+      "path": "maps/7-18 - Death of a Patriot.webp",
       "sha256": "fb710f4ef99dc9c8d5e457fd63e1cefc2eeffacc83f9372d62fa26ce187ebde8",
       "source": {
         "provider": "Closure Wiki",

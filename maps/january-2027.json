@@ -4,7 +4,7 @@
     {
       "stage": "DM-EX-4",
       "mode": "Challenge",
-      "path": "maps/act9d0_ex04.webp",
+      "path": "maps/DM-EX-4 - Judgment.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act9d0_ex04",
@@ -17,7 +17,7 @@
     {
       "stage": "11-6",
       "mode": "Adverse",
-      "path": "maps/main_11-05.webp",
+      "path": "maps/11-6 - Culture Unfolding.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_11-05",
@@ -30,7 +30,7 @@
     {
       "stage": "MN-EX-7",
       "mode": "Challenge",
-      "path": "maps/act13d5_ex07.webp",
+      "path": "maps/MN-EX-7 - Left-handed Battle.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act13d5_ex07",
@@ -43,7 +43,7 @@
     {
       "stage": "BI-8",
       "mode": "Normal",
-      "path": "maps/act14side_08.webp",
+      "path": "maps/BI-8 - Check.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act14side_08",
@@ -56,7 +56,7 @@
     {
       "stage": "SV-EX-7",
       "mode": "Challenge",
-      "path": "maps/act18d3_ex07.webp",
+      "path": "maps/SV-EX-7 - Fire and Water Unmixing.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act18d3_ex07",
@@ -69,7 +69,7 @@
     {
       "stage": "9-17",
       "mode": "Adverse",
-      "path": "maps/main_09-15.webp",
+      "path": "maps/9-17 - Victorian Soldier.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_09-15",
@@ -82,7 +82,7 @@
     {
       "stage": "RI-EX-5",
       "mode": "Challenge",
-      "path": "maps/act12d0_ex05.webp",
+      "path": "maps/RI-EX-5 - Trap Within the Leaves.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act12d0_ex05",
@@ -95,7 +95,7 @@
     {
       "stage": "TW-EX-4",
       "mode": "Challenge",
-      "path": "maps/act11d0_ex04.webp",
+      "path": "maps/TW-EX-4 - Melodic Front.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act11d0_ex04",
@@ -108,7 +108,7 @@
     {
       "stage": "BI-EX-3",
       "mode": "Challenge",
-      "path": "maps/act14side_ex03.webp",
+      "path": "maps/BI-EX-3 - En Passant.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act14side_ex03",
@@ -121,7 +121,7 @@
     {
       "stage": "12-10",
       "mode": "Adverse",
-      "path": "maps/main_12-09.webp",
+      "path": "maps/12-10 - Broadcast Hotline is Busy.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_12-09",
@@ -134,7 +134,7 @@
     {
       "stage": "WR-EX-6",
       "mode": "Challenge",
-      "path": "maps/act16d5_ex06.webp",
+      "path": "maps/WR-EX-6 - Holding the Pass.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act16d5_ex06",
@@ -147,7 +147,7 @@
     {
       "stage": "NL-EX-5",
       "mode": "Challenge",
-      "path": "maps/act13side_ex05.webp",
+      "path": "maps/NL-EX-5 - Fanatic Fans.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act13side_ex05",
@@ -160,7 +160,7 @@
     {
       "stage": "15-10",
       "mode": "Adverse",
-      "path": "maps/main_15-09.webp",
+      "path": "maps/15-10 - Dissociated Space.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_15-09",
@@ -173,7 +173,7 @@
     {
       "stage": "MB-EX-7",
       "mode": "Challenge",
-      "path": "maps/act15d0_ex07.webp",
+      "path": "maps/MB-EX-7 - Under Construction.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act15d0_ex07",
@@ -186,7 +186,7 @@
     {
       "stage": "11-16",
       "mode": "Adverse",
-      "path": "maps/main_11-14.webp",
+      "path": "maps/11-16 - Glory's Hunting Grounds.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_11-14",
@@ -199,7 +199,7 @@
     {
       "stage": "GT-HX-1",
       "mode": "Challenge",
-      "path": "maps/a001_ex04.webp",
+      "path": "maps/GT-HX-1 - The Treasure of the Kazimierz Mortica.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "a001_ex04",
@@ -212,7 +212,7 @@
     {
       "stage": "TW-EX-8",
       "mode": "Challenge",
-      "path": "maps/act11d0_ex08.webp",
+      "path": "maps/TW-EX-8 - Distant Outlook.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act11d0_ex08",
@@ -225,7 +225,7 @@
     {
       "stage": "RI-EX-4",
       "mode": "Challenge",
-      "path": "maps/act12d0_ex04.webp",
+      "path": "maps/RI-EX-4 - No Gain Without Loss.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act12d0_ex04",
@@ -238,7 +238,7 @@
     {
       "stage": "6-16",
       "mode": "Challenge",
-      "path": "maps/main_06-14.webp",
+      "path": "maps/6-16 - Black Rabbit, White Rabbit.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_06-14",
@@ -251,7 +251,7 @@
     {
       "stage": "MN-EX-3",
       "mode": "Challenge",
-      "path": "maps/act13d5_ex03.webp",
+      "path": "maps/MN-EX-3 - Members-only Passage.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act13d5_ex03",
@@ -264,7 +264,7 @@
     {
       "stage": "NL-EX-7",
       "mode": "Challenge",
-      "path": "maps/act13side_ex07.webp",
+      "path": "maps/NL-EX-7 - Backup Club.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act13side_ex07",
@@ -277,7 +277,7 @@
     {
       "stage": "17-12",
       "mode": "Adverse",
-      "path": "maps/main_17-11.webp",
+      "path": "maps/17-12 - The First Handshake.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_17-11",
@@ -290,7 +290,7 @@
     {
       "stage": "DM-EX-3",
       "mode": "Challenge",
-      "path": "maps/act9d0_ex03.webp",
+      "path": "maps/DM-EX-3 - Rush.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act9d0_ex03",
@@ -303,7 +303,7 @@
     {
       "stage": "OF-EX3",
       "mode": "Challenge",
-      "path": "maps/a003_ex03.webp",
+      "path": "maps/OF-EX3 - Interview Time.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "a003_ex03",
@@ -316,7 +316,7 @@
     {
       "stage": "MB-EX-6",
       "mode": "Challenge",
-      "path": "maps/act15d0_ex06.webp",
+      "path": "maps/MB-EX-6 - Factory.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act15d0_ex06",
@@ -329,7 +329,7 @@
     {
       "stage": "SV-EX-4",
       "mode": "Challenge",
-      "path": "maps/act18d3_ex04.webp",
+      "path": "maps/SV-EX-4 - The Brink of Collapse.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act18d3_ex04",
@@ -342,7 +342,7 @@
     {
       "stage": "WR-EX-4",
       "mode": "Challenge",
-      "path": "maps/act16d5_ex04.webp",
+      "path": "maps/WR-EX-4 - Aesthetics.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act16d5_ex04",
@@ -355,7 +355,7 @@
     {
       "stage": "NL-EX-8",
       "mode": "Normal",
-      "path": "maps/act13side_ex08.webp",
+      "path": "maps/NL-EX-8 - Exclusive Interview.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act13side_ex08",
@@ -368,7 +368,7 @@
     {
       "stage": "BI-EX-5",
       "mode": "Challenge",
-      "path": "maps/act14side_ex05.webp",
+      "path": "maps/BI-EX-5 - Discovered Check.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "act14side_ex05",
@@ -381,7 +381,7 @@
     {
       "stage": "11-15",
       "mode": "Adverse",
-      "path": "maps/main_11-13.webp",
+      "path": "maps/11-15 - The Earth Shakes.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "main_11-13",
@@ -394,7 +394,7 @@
     {
       "stage": "H10-2",
       "mode": "H stage",
-      "path": "maps/hard_10-02.webp",
+      "path": "maps/H10-2 - Operation Helios-2.webp",
       "source": {
         "provider": "Closure Wiki",
         "stageId": "hard_10-02",

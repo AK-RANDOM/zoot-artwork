@@ -8,6 +8,7 @@ const repository = 'yuanyan3060/ArknightsGameResource'
 const revision = 'b1bb990f68e51b7f085516371021e5bdd8a8b653'
 const inventoryPath = path.join(store, 'stage-enemy-source.json')
 const manifestPath = path.join(store, 'stage-enemy-manifest.json')
+const naming = JSON.parse(await fs.readFile(path.join(store, 'stage-enemy-names.json'), 'utf8'))
 const hash = (algorithm, bytes) => createHash(algorithm).update(bytes).digest('hex')
 const blobHash = (bytes) => hash('sha1', Buffer.concat([Buffer.from('blob ' + bytes.length + '\0'), bytes]))
 const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms))
@@ -58,7 +59,9 @@ try {
       const index = cursor++, entry = tasks[index]
       try {
         if (entry.path.includes('..') || path.isAbsolute(entry.path) || entry.path.includes('\\')) throw new Error('Unsafe asset path')
-        const relative = (entry.kind === 'map' ? 'maps/' : 'enemies/') + entry.path
+        const name = naming.files[entry.kind + '/' + entry.path]
+        if (!name) throw new Error('Missing human-readable filename for ' + entry.path)
+        const relative = name.path
         const target = path.join(store, relative)
         const source = 'https://raw.githubusercontent.com/' + repository + '/' + revision + '/' + entry.kind + '/' + entry.path.split('/').map(encodeURIComponent).join('/')
         const valid = bytes => bytes.length === entry.size && blobHash(bytes) === entry.sha
@@ -79,7 +82,7 @@ try {
           downloaded++
         }
         if (bytes.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || bytes.subarray(12, 16).toString() !== 'IHDR') throw new Error('Invalid PNG image')
-        assets[index] = { kind: entry.kind === 'map' ? 'stage' : 'enemy', path: relative, source, gitBlob: entry.sha, bytes: bytes.length, sha256: hash('sha256', bytes), width: bytes.readUInt32BE(16), height: bytes.readUInt32BE(20) }
+        assets[index] = { ...name, kind: entry.kind === 'map' ? 'stage' : 'enemy', path: relative, source, gitBlob: entry.sha, bytes: bytes.length, sha256: hash('sha256', bytes), width: bytes.readUInt32BE(16), height: bytes.readUInt32BE(20) }
       } catch (error) {
         failures.push({ path: entry.kind + '/' + entry.path, error: error.message })
       }
@@ -95,7 +98,7 @@ if (failures.length) {
   await fs.writeFile(path.join(store, '.tmp/stage-enemy-failures.json'), JSON.stringify(failures, null, 2))
   throw new Error(failures.length + ' images failed; rerun to resume. Manifest was not published.')
 }
-const manifest = { schemaVersion: 1, repository, revision, counts: { stages: assets.filter(asset => asset.kind === 'stage').length, enemies: assets.filter(asset => asset.kind === 'enemy').length }, bytes: assets.reduce((total, asset) => total + asset.bytes, 0), assets }
+const manifest = { schemaVersion: 1, repository, revision, namingRevision: naming.revision, counts: { stages: assets.filter(asset => asset.kind === 'stage').length, enemies: assets.filter(asset => asset.kind === 'enemy').length }, bytes: assets.reduce((total, asset) => total + asset.bytes, 0), assets }
 await fs.writeFile(manifestPath, JSON.stringify(manifest, null, 2) + '\n')
 console.log(JSON.stringify({ success: true, counts: manifest.counts, bytes: manifest.bytes }))
 
@@ -104,5 +107,5 @@ for (const [kind, directory] of [['stage', 'maps'], ['enemy', 'enemies']]) {
   const heading = kind === 'stage' ? 'Stage map images' : 'Enemy images'
   await fs.writeFile(path.join(store, directory, 'INDEX.md'), '# ' + heading + '\n\n' +
     entries.length + ' PNG images from [' + repository + '](https://github.com/' + repository + '/tree/' + revision + '/' + (kind === 'stage' ? 'map' : 'enemy') + ').\n\n' +
-    entries.map(asset => '- [' + path.basename(asset.path, '.png') + '](' + path.basename(asset.path) + ') — ' + asset.width + ' × ' + asset.height).join('\n') + '\n')
+    entries.map(asset => '- [' + path.basename(asset.path, '.png') + '](' + encodeURIComponent(path.basename(asset.path)) + ') — ' + asset.width + ' × ' + asset.height).join('\n') + '\n')
 }
