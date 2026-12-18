@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "b1bb990f68e51b7f085516371021e5bdd8a8b653",
+  "assets": [
+    {
+      "id": "enemy_1525_blkswb",
+      "name": "Degenbrecher",
+      "path": "bosses/enemy_1525_blkswb.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1525_blkswb.png",
+      "sha256": "2ed078316f00256c9f0b166e34b8b268d3bf4812495ab887709822654e40fc48"
+    },
+    {
+      "id": "enemy_1511_mdrock",
+      "name": "Mudrock",
+      "path": "bosses/enemy_1511_mdrock.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1511_mdrock.png",
+      "sha256": "1a46595521e22842df6bba4bbae6bed2bc0782365f7fca227cf5a9ff6341647e"
+    },
+    {
+      "id": "enemy_1510_frstar2",
+      "name": "FrostNova, 'Winter's Scar'",
+      "path": "bosses/enemy_1510_frstar2.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1510_frstar2.png",
+      "sha256": "6af68aa677361d1ab92974eb790ff7b49dee696b99942e29017d52b66b1be066"
+    },
+    {
+      "id": "enemy_1524_bldkgt",
+      "name": "The Blood Knight Dikaiopolis",
+      "path": "bosses/enemy_1524_bldkgt.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1524_bldkgt.png",
+      "sha256": "db96fd18e0ce52021984050e815db86b7665adaf4a083176ab44de52b8b38317"
+    },
+    {
+      "id": "enemy_1528_manfri",
+      "name": "Manfred",
+      "path": "bosses/enemy_1528_manfri.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1528_manfri.png",
+      "sha256": "cc5104c1c5fa2acce211f1f7513d9751b48511fc5559a4defa0a2e180dcc3656"
+    }
+  ]
+}

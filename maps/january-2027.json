@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "maps": [
+    {
+      "stage": "DM-EX-4",
+      "mode": "Challenge",
+      "path": "maps/act9d0_ex04.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act9d0_ex04",
+        "url": "https://static.closure.wiki/v3/mappreviews/act9d0_ex04.webp",
+        "pageUrl": "https://closure.wiki/operations/act9d0_ex04",
+        "referenceOnly": true
+      },
+      "sha256": "76c92a58b024bcd15ac84f1d0069070f6bb0cf0c08e1f796e3b2beb5b75e7a58"
+    },
+    {
+      "stage": "11-6",
+      "mode": "Adverse",
+      "path": "maps/main_11-05.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_11-05",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_11-05.webp",
+        "pageUrl": "https://closure.wiki/operations/main_11-05",
+        "referenceOnly": true
+      },
+      "sha256": "347fba545e6658b36efc8bfd2831238f83bfd8d822055e635790d021b07e7f84"
+    },
+    {
+      "stage": "MN-EX-7",
+      "mode": "Challenge",
+      "path": "maps/act13d5_ex07.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act13d5_ex07",
+        "url": "https://static.closure.wiki/v3/mappreviews/act13d5_ex07.webp",
+        "pageUrl": "https://closure.wiki/operations/act13d5_ex07",
+        "referenceOnly": true
+      },
+      "sha256": "273e0bec8e6e5f2f48d0cfb6aba8bba295ed340b8bc0c3f8c4175cbe1afacee1"
+    },
+    {
+      "stage": "BI-8",
+      "mode": "Normal",
+      "path": "maps/act14side_08.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act14side_08",
+        "url": "https://static.closure.wiki/v3/mappreviews/act14side_08.webp",
+        "pageUrl": "https://closure.wiki/operations/act14side_08",
+        "referenceOnly": true
+      },
+      "sha256": "c43c139dc2a696d31d60fbc0e156667bfa3efb08f52d30718dc8216b5aafb33a"
+    },
+    {
+      "stage": "SV-EX-7",
+      "mode": "Challenge",
+      "path": "maps/act18d3_ex07.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act18d3_ex07",
+        "url": "https://static.closure.wiki/v3/mappreviews/act18d3_ex07.webp",
+        "pageUrl": "https://closure.wiki/operations/act18d3_ex07",
+        "referenceOnly": true
+      },
+      "sha256": "d6b2f0e3c202e436794e34ef8385d7fb9962313c23eedf0798ac9a642abb69b3"
+    },
+    {
+      "stage": "9-17",
+      "mode": "Adverse",
+      "path": "maps/main_09-15.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_09-15",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_09-15.webp",
+        "pageUrl": "https://closure.wiki/operations/main_09-15",
+        "referenceOnly": true
+      },
+      "sha256": "8ab971bbdaa05dc5d25847f8c7db33883c5b7a263c35c3e2fed86343b20ab6d0"
+    },
+    {
+      "stage": "RI-EX-5",
+      "mode": "Challenge",
+      "path": "maps/act12d0_ex05.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act12d0_ex05",
+        "url": "https://static.closure.wiki/v3/mappreviews/act12d0_ex05.webp",
+        "pageUrl": "https://closure.wiki/operations/act12d0_ex05",
+        "referenceOnly": true
+      },
+      "sha256": "b760530ab77f7311414d88b8b21cc4f8267de35f1c568766700232d28537800b"
+    },
+    {
+      "stage": "TW-EX-4",
+      "mode": "Challenge",
+      "path": "maps/act11d0_ex04.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act11d0_ex04",
+        "url": "https://static.closure.wiki/v3/mappreviews/act11d0_ex04.webp",
+        "pageUrl": "https://closure.wiki/operations/act11d0_ex04",
+        "referenceOnly": true
+      },
+      "sha256": "a381987d0b87233423d3b26aa6d460673e796392110cc5f67435ec54c7ba8872"
+    },
+    {
+      "stage": "BI-EX-3",
+      "mode": "Challenge",
+      "path": "maps/act14side_ex03.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act14side_ex03",
+        "url": "https://static.closure.wiki/v3/mappreviews/act14side_ex03.webp",
+        "pageUrl": "https://closure.wiki/operations/act14side_ex03",
+        "referenceOnly": true
+      },
+      "sha256": "ebe95be7bbcb88269aa8ec7cfe0978bf514c2cc5db8e5be4327980bd44c6eb12"
+    },
+    {
+      "stage": "12-10",
+      "mode": "Adverse",
+      "path": "maps/main_12-09.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_12-09",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_12-09.webp",
+        "pageUrl": "https://closure.wiki/operations/main_12-09",
+        "referenceOnly": true
+      },
+      "sha256": "cf646647ff38e247dd06d161d4058c14df1ba7ce1a76520b7a9d000123fd5a0c"
+    },
+    {
+      "stage": "WR-EX-6",
+      "mode": "Challenge",
+      "path": "maps/act16d5_ex06.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act16d5_ex06",
+        "url": "https://static.closure.wiki/v3/mappreviews/act16d5_ex06.webp",
+        "pageUrl": "https://closure.wiki/operations/act16d5_ex06",
+        "referenceOnly": true
+      },
+      "sha256": "aea7d99df89730551cf6dd86f8eabae5bb3ec9cd7d1134d1608f62954d7e32e5"
+    },
+    {
+      "stage": "NL-EX-5",
+      "mode": "Challenge",
+      "path": "maps/act13side_ex05.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act13side_ex05",
+        "url": "https://static.closure.wiki/v3/mappreviews/act13side_ex05.webp",
+        "pageUrl": "https://closure.wiki/operations/act13side_ex05",
+        "referenceOnly": true
+      },
+      "sha256": "6eb15dacd32dc5e7c8ff2404bd14a5935e8717cd185e3aaf1add3c741e8e1b23"
+    },
+    {
+      "stage": "15-10",
+      "mode": "Adverse",
+      "path": "maps/main_15-09.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_15-09",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_15-09.webp",
+        "pageUrl": "https://closure.wiki/operations/main_15-09",
+        "referenceOnly": true
+      },
+      "sha256": "99c209b36290477564e0a78289c6e2c0b7a3971c2bfe35deb162ef33818d616a"
+    },
+    {
+      "stage": "MB-EX-7",
+      "mode": "Challenge",
+      "path": "maps/act15d0_ex07.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act15d0_ex07",
+        "url": "https://static.closure.wiki/v3/mappreviews/act15d0_ex07.webp",
+        "pageUrl": "https://closure.wiki/operations/act15d0_ex07",
+        "referenceOnly": true
+      },
+      "sha256": "79a5e72803fb5213fb6a2ea3494def5a95911ed45f4f8685322da6fdefac5cbf"
+    },
+    {
+      "stage": "11-16",
+      "mode": "Adverse",
+      "path": "maps/main_11-14.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_11-14",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_11-14.webp",
+        "pageUrl": "https://closure.wiki/operations/main_11-14",
+        "referenceOnly": true
+      },
+      "sha256": "edaf563574fba184a9d874da807f8a8f2103bd726116a95d3013d2cae2006b4f"
+    },
+    {
+      "stage": "GT-HX-1",
+      "mode": "Challenge",
+      "path": "maps/a001_ex04.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "a001_ex04",
+        "url": "https://static.closure.wiki/v3/mappreviews/a001_ex04.webp",
+        "pageUrl": "https://closure.wiki/operations/a001_ex04",
+        "referenceOnly": true
+      },
+      "sha256": "173c0ccd4410b4f728b9467d8422325828037c8a8ccd2d797c64123b52be1248"
+    },
+    {
+      "stage": "TW-EX-8",
+      "mode": "Challenge",
+      "path": "maps/act11d0_ex08.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act11d0_ex08",
+        "url": "https://static.closure.wiki/v3/mappreviews/act11d0_ex08.webp",
+        "pageUrl": "https://closure.wiki/operations/act11d0_ex08",
+        "referenceOnly": true
+      },
+      "sha256": "5cad981c149d30134d7bd3d89226023f57f33739ee3262f0801b7d4b6a7a0a68"
+    },
+    {
+      "stage": "RI-EX-4",
+      "mode": "Challenge",
+      "path": "maps/act12d0_ex04.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act12d0_ex04",
+        "url": "https://static.closure.wiki/v3/mappreviews/act12d0_ex04.webp",
+        "pageUrl": "https://closure.wiki/operations/act12d0_ex04",
+        "referenceOnly": true
+      },
+      "sha256": "2f8b41dc5a8114f58271dba8bdd0d772889a160a197f7f8a6ebf6f0fe32f676b"
+    },
+    {
+      "stage": "6-16",
+      "mode": "Challenge",
+      "path": "maps/main_06-14.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_06-14",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_06-14.webp",
+        "pageUrl": "https://closure.wiki/operations/main_06-14",
+        "referenceOnly": true
+      },
+      "sha256": "e5263bef993075af4298d0f54266e5205cc6a9dd6894dd0cf1f5c550f0fcf56b"
+    },
+    {
+      "stage": "MN-EX-3",
+      "mode": "Challenge",
+      "path": "maps/act13d5_ex03.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act13d5_ex03",
+        "url": "https://static.closure.wiki/v3/mappreviews/act13d5_ex03.webp",
+        "pageUrl": "https://closure.wiki/operations/act13d5_ex03",
+        "referenceOnly": true
+      },
+      "sha256": "2d049f6264fb75d87a8091e878c0b0300ccccb73c4d8a34245d13d23f3cae59d"
+    },
+    {
+      "stage": "NL-EX-7",
+      "mode": "Challenge",
+      "path": "maps/act13side_ex07.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act13side_ex07",
+        "url": "https://static.closure.wiki/v3/mappreviews/act13side_ex07.webp",
+        "pageUrl": "https://closure.wiki/operations/act13side_ex07",
+        "referenceOnly": true
+      },
+      "sha256": "e25805b55f72954f7fa0058ce9241bd02436c3b8e7e7e489858556dd77856d75"
+    },
+    {
+      "stage": "17-12",
+      "mode": "Adverse",
+      "path": "maps/main_17-11.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_17-11",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_17-11.webp",
+        "pageUrl": "https://closure.wiki/operations/main_17-11",
+        "referenceOnly": true
+      },
+      "sha256": "90d0daf85964109c5dba5c732a97a4d72df76cec4c10a598ad95e01f47fea831"
+    },
+    {
+      "stage": "DM-EX-3",
+      "mode": "Challenge",
+      "path": "maps/act9d0_ex03.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act9d0_ex03",
+        "url": "https://static.closure.wiki/v3/mappreviews/act9d0_ex03.webp",
+        "pageUrl": "https://closure.wiki/operations/act9d0_ex03",
+        "referenceOnly": true
+      },
+      "sha256": "43ddf49ff801c574ab88971df45debcd47c19f8c000ffee54a8880675885218f"
+    },
+    {
+      "stage": "OF-EX3",
+      "mode": "Challenge",
+      "path": "maps/a003_ex03.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "a003_ex03",
+        "url": "https://static.closure.wiki/v3/mappreviews/a003_ex03.webp",
+        "pageUrl": "https://closure.wiki/operations/a003_ex03",
+        "referenceOnly": true
+      },
+      "sha256": "03eed7293ae8198a7ecf0e8422c0423ab2878095a0755db83748bf0386702fe8"
+    },
+    {
+      "stage": "MB-EX-6",
+      "mode": "Challenge",
+      "path": "maps/act15d0_ex06.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act15d0_ex06",
+        "url": "https://static.closure.wiki/v3/mappreviews/act15d0_ex06.webp",
+        "pageUrl": "https://closure.wiki/operations/act15d0_ex06",
+        "referenceOnly": true
+      },
+      "sha256": "c4721345003a5090884ae4a964a95dde12e8f346f0283f481b4da0cb4e9d8c3a"
+    },
+    {
+      "stage": "SV-EX-4",
+      "mode": "Challenge",
+      "path": "maps/act18d3_ex04.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act18d3_ex04",
+        "url": "https://static.closure.wiki/v3/mappreviews/act18d3_ex04.webp",
+        "pageUrl": "https://closure.wiki/operations/act18d3_ex04",
+        "referenceOnly": true
+      },
+      "sha256": "379b32e3b53818ba32f9d8cc9f675636c88f48c1f6d2b7b0f9ec59a82c63d7e1"
+    },
+    {
+      "stage": "WR-EX-4",
+      "mode": "Challenge",
+      "path": "maps/act16d5_ex04.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act16d5_ex04",
+        "url": "https://static.closure.wiki/v3/mappreviews/act16d5_ex04.webp",
+        "pageUrl": "https://closure.wiki/operations/act16d5_ex04",
+        "referenceOnly": true
+      },
+      "sha256": "def1ea1954cfcb1dac57b5e512e2c174ecfda03ae1b23f15ecd2cc65ec81707d"
+    },
+    {
+      "stage": "NL-EX-8",
+      "mode": "Normal",
+      "path": "maps/act13side_ex08.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act13side_ex08",
+        "url": "https://static.closure.wiki/v3/mappreviews/act13side_ex08.webp",
+        "pageUrl": "https://closure.wiki/operations/act13side_ex08",
+        "referenceOnly": true
+      },
+      "sha256": "192695cf7c2d2e003bdd42b465de505d7b1ec76bfde2406e0d93dabb829bc759"
+    },
+    {
+      "stage": "BI-EX-5",
+      "mode": "Challenge",
+      "path": "maps/act14side_ex05.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "act14side_ex05",
+        "url": "https://static.closure.wiki/v3/mappreviews/act14side_ex05.webp",
+        "pageUrl": "https://closure.wiki/operations/act14side_ex05",
+        "referenceOnly": true
+      },
+      "sha256": "153922ff22f85df1fd11972b66b0af2ce9a8e7cec466a59f0f635aa18baa9a3a"
+    },
+    {
+      "stage": "11-15",
+      "mode": "Adverse",
+      "path": "maps/main_11-13.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "main_11-13",
+        "url": "https://static.closure.wiki/v3/mappreviews/main_11-13.webp",
+        "pageUrl": "https://closure.wiki/operations/main_11-13",
+        "referenceOnly": true
+      },
+      "sha256": "8ef6cf506243148930a52e58397663fd3c684f6774bb320cd0db200b2b0537dc"
+    },
+    {
+      "stage": "H10-2",
+      "mode": "H stage",
+      "path": "maps/hard_10-02.webp",
+      "source": {
+        "provider": "Closure Wiki",
+        "stageId": "hard_10-02",
+        "url": "https://static.closure.wiki/v3/mappreviews/hard_10-02.webp",
+        "pageUrl": "https://closure.wiki/operations/hard_10-02",
+        "referenceOnly": true
+      },
+      "sha256": "7fc029765f9806b783265f4ecf2ab686b9a66a516ea3581380a98a3f4d939c57"
+    }
+  ]
+}
