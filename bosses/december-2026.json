@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "yuanyan3060/ArknightsGameResource",
+  "sourceRevision": "b1bb990f68e51b7f085516371021e5bdd8a8b653",
+  "assets": [
+    {
+      "id": "enemy_1050_lslime",
+      "name": "'Pompeii'",
+      "path": "bosses/enemy_1050_lslime.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1050_lslime.png",
+      "sha256": "9722f599c8b3701c312709dc513e09e1295367a12c2ef7d047bca73104f8096e"
+    },
+    {
+      "id": "enemy_1513_dekght",
+      "name": "Corrupted Knight",
+      "path": "bosses/enemy_1513_dekght.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1513_dekght.png",
+      "sha256": "9e1a7c9d04aae50d8650c5537939399c0b5a2d75f34c4a989f5052e6f4a2f1cf"
+    },
+    {
+      "id": "enemy_1513_dekght_2",
+      "name": "Withered Knight",
+      "path": "bosses/enemy_1513_dekght_2.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1513_dekght_2.png",
+      "sha256": "d094ee9ff541ddee5458cb222ce4bb0655ec40826f880050da78ca04175cee1a"
+    },
+    {
+      "id": "enemy_1511_mdrock",
+      "name": "Mudrock",
+      "path": "bosses/enemy_1511_mdrock.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1511_mdrock.png",
+      "sha256": "1a46595521e22842df6bba4bbae6bed2bc0782365f7fca227cf5a9ff6341647e"
+    },
+    {
+      "id": "enemy_1509_mousek",
+      "name": "'Rat King'",
+      "path": "bosses/enemy_1509_mousek.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1509_mousek.png",
+      "sha256": "c8ea81617a8fee3c417362e67da1b3b053f160a0cf7c99b396f19342e83cdbc7"
+    },
+    {
+      "id": "enemy_1512_mcmstr",
+      "name": "'The Big Ugly Thing'",
+      "path": "bosses/enemy_1512_mcmstr.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1512_mcmstr.png",
+      "sha256": "c00fad7137069b5b80170f4e4d7d949fb1208b9837211ced8f528f90e0bdc48f"
+    },
+    {
+      "id": "enemy_1516_jakill",
+      "name": "Jesselton Williams",
+      "path": "bosses/enemy_1516_jakill.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1516_jakill.png",
+      "sha256": "93760d9aab45f296592341ca68cf183144de3e34609ca953cc966c70ba65edf5"
+    },
+    {
+      "id": "enemy_1524_bldkgt",
+      "name": "The Blood Knight Dikaiopolis",
+      "path": "bosses/enemy_1524_bldkgt.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1524_bldkgt.png",
+      "sha256": "db96fd18e0ce52021984050e815db86b7665adaf4a083176ab44de52b8b38317"
+    },
+    {
+      "id": "enemy_1001_bigbo_2",
+      "name": "Big Adam",
+      "path": "bosses/enemy_1001_bigbo_2.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1001_bigbo_2.png",
+      "sha256": "1fe9d9cdd2845a3f4b311aa9b434020bb44e7e73388f36d1a052771b3bbbd552"
+    },
+    {
+      "id": "enemy_1506_patrt",
+      "name": "Patriot",
+      "path": "bosses/enemy_1506_patrt.png",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/b1bb990f68e51b7f085516371021e5bdd8a8b653/enemy/enemy_1506_patrt.png",
+      "sha256": "d71924a23766514e5c04d70165baeb8dff9d6f303d15ce012ba371329116bd75"
+    }
+  ]
+}
