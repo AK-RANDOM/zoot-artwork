@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "reference": "https://arknights.timo.beer/story-map/la",
+  "assets": [
+    {
+      "code": "MS",
+      "name": "For Tomorrow",
+      "path": "story-lines/MS - For Tomorrow.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_ms.webp",
+      "sha256": "8a471197623e8bc62f7903c34d9069f8c93f9259cd23a5e325ed2da294ddc322"
+    },
+    {
+      "code": "ST",
+      "name": "Summertime Beats",
+      "path": "story-lines/ST - Summertime Beats.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_st.webp",
+      "sha256": "a7544dd09df46877a2bb17d4e46d9d0349695c03079abee82238d3a295d0538c"
+    },
+    {
+      "code": "RL",
+      "name": "The Ark",
+      "path": "story-lines/RL - The Ark.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_rl.webp",
+      "sha256": "e559da033a4e0881e6f3f8f1d07afad7b1ca0021f5e220e2ff1a2ba0728f047a"
+    },
+    {
+      "code": "KA",
+      "name": "Under the Neon",
+      "path": "story-lines/KA - Under the Neon.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_ka.webp",
+      "sha256": "4a64241e39e07d0c041d94c9123dea95e5b58185d36fd9fb88d310b2b988a5c8"
+    },
+    {
+      "code": "LE",
+      "name": "Spire Mirages",
+      "path": "story-lines/LE - Spire Mirages.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_le.webp",
+      "sha256": "b0fed1d30a4c9dcb4634ba55f67b74803ae60fd822675e7feeee2acc5a14da2f"
+    },
+    {
+      "code": "TS",
+      "name": "Tales of Terra",
+      "path": "story-lines/TS - Tales of Terra.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_ts.webp",
+      "sha256": "f2433b4ae8f6185c9b05312253c19d9fec0999ceeccde73b4d655a9c21c5918a"
+    },
+    {
+      "code": "AE",
+      "name": "Glimpse of the Depths",
+      "path": "story-lines/AE - Glimpse of the Depths.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_ae.webp",
+      "sha256": "84ebac5adec6095013b1c0924f7404179ce5ab21681b551284208c5c3745482f"
+    },
+    {
+      "code": "SU",
+      "name": "Through the Ages",
+      "path": "story-lines/SU - Through the Ages.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_su.webp",
+      "sha256": "0f1fdd4ab45426c4c3ea347db338e5f26c6e32d2746fb6b4e7af69253d2592d4"
+    },
+    {
+      "code": "RH",
+      "name": "Those Who Take The Future",
+      "path": "story-lines/RH - Those Who Take The Future.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_rh.webp",
+      "sha256": "6f5a63e246967e825119b77f55495f0dbb0bd26f57eefa4ec965e1fac0719b7d"
+    },
+    {
+      "code": "KJ",
+      "name": "Snow and Silver Steel",
+      "path": "story-lines/KJ - Snow and Silver Steel.webp",
+      "source": "https://arknights.timo.beer/storymap/lg/storyline_kj.webp",
+      "sha256": "5aae98c05729b0736516761083fb96bfb8898151871bbc39589f22bbd00934ef"
+    }
+  ]
+}
