@@ -209,7 +209,7 @@ try {
   if (!digest || !hash)
     throw new Error("Cannot read released metadata selection");
   const response = await fetch(
-    `https://raw.githubusercontent.com/AK-RANDOM/zoot-randomizer-arknights/codex/data-packages/packages/${digest}/package.json.gz`,
+    `https://raw.githubusercontent.com/AK-RANDOM/zoot-dispatcher-arknights/refs/heads/codex/data-packages/packages/${digest}/package.json.gz`,
   );
   if (!response.ok) throw new Error("Released metadata labels unavailable");
   const body = gunzipSync(new Uint8Array(await response.arrayBuffer()), {
