@@ -28,6 +28,13 @@
       "sha256": "ee50d2d60fc158c5c2ac6c83a0492ac23274be2414e40560360c3b3aef192d11",
       "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/avatar/char_002_amiya_epoque%234.png"
     },
+    "avatar/char_002_amiya_sale#21.png": {
+      "bytes": 61813,
+      "gitBlob": "3010c6a7d096370d37476121ee082482feb78d88",
+      "path": "operators/Amiya (Caster)/avatar_rippling_moonlight.png",
+      "sha256": "8d1dbaf710792b56d47dbc358c9e2db7c784755b0bbe1d7863e6b1c8541a4bb4",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/avatar/char_002_amiya_sale%2321.png"
+    },
     "avatar/char_002_amiya_test#1.png": {
       "bytes": 63036,
       "gitBlob": "4697b14f22c99eb389e5d96e7cf6f914625ee05c",
@@ -7119,6 +7126,13 @@
       "sha256": "cba853a21ba1067f4fb60ef5ecaaba1812d13e779f8cb6ab4b9c8392165ea699",
       "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/avatar/char_4132_ascln_iteration%234.png"
     },
+    "avatar/char_4132_ascln_sale#21.png": {
+      "bytes": 63133,
+      "gitBlob": "1b37dfb852545bd5e5ef0991c23d18151a650eca",
+      "path": "operators/Ascalon/avatar_upon_pavilions_of_jade.png",
+      "sha256": "c2c28b9120306c9cf87aea335a1f441f25da82fed9368ff538f7313cef371a4e",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/avatar/char_4132_ascln_sale%2321.png"
+    },
     "avatar/char_4133_logos.png": {
       "bytes": 57146,
       "gitBlob": "f5f565f0ffeaa834becee0d5909c91874213b2e8",
@@ -7139,6 +7153,13 @@
       "path": "operators/Logos/avatar_radiant_serenity.png",
       "sha256": "0ed5fd5d4f3c39d10453922e097ee13dff28e1554afcf18186827663889ca765",
       "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/avatar/char_4133_logos_ambienceSynesthesia%236.png"
+    },
+    "avatar/char_4133_logos_sale#21.png": {
+      "bytes": 66651,
+      "gitBlob": "2b01c950c99f562f4dde56e48b1c79794f64d46b",
+      "path": "operators/Logos/avatar_under_wings_of_shadow.png",
+      "sha256": "b4a85b64627d53004bc0d950f987a10b176abd337ac5432bce917c170a18c0ae",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/avatar/char_4133_logos_sale%2321.png"
     },
     "avatar/char_4134_cetsyr.png": {
       "bytes": 66457,
@@ -8018,9 +8039,9 @@
     "avatar/char_4198_christ_epoque#56.png": {
       "bytes": 61817,
       "gitBlob": "9b33c5beaaf6a03810605267e4e23a2f27e601b1",
-      "path": "operators/Miss.Christine/avatar_底绒舞会.png",
+      "path": "operators/Miss.Christine/avatar_the_underfur_soirée.png",
       "sha256": "2c81d7dd2648c9d85019ae81fcc757552bd8e7b33f5989a3a25b1008a4883337",
-      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/avatar/char_4198_christ_epoque%2356.png"
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/avatar/char_4198_christ_epoque%2356.png"
     },
     "avatar/char_4199_makiri.png": {
       "bytes": 70237,
@@ -10587,19 +10608,19 @@
     },
     "is/squad/rogue_6_band_13.png": {
       "bytes": 88103,
-      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Ground-Breaching-Squad--rogue_6_band_13.png",
+      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Low-Ground-Breaching-Squad--rogue_6_band_13.png",
       "sha256": "d83afacf1263a312d6b8c1ff845ad4334cdb7a5bcd4c04779f749aba0ecd7391",
       "source": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn/ui/rogueliketopic/topics/rogue_6/init/initreliciconpic/rogue_6_band_13.png"
     },
     "is/squad/rogue_6_band_14.png": {
       "bytes": 86646,
-      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Primal-Studies-Squad--rogue_6_band_14.png",
+      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Root-Research-Squad--rogue_6_band_14.png",
       "sha256": "7b378262482e3cc458043bafd75d8511adfc04100576cb816ebc032b1c115224",
       "source": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn/ui/rogueliketopic/topics/rogue_6/init/initreliciconpic/rogue_6_band_14.png"
     },
     "is/squad/rogue_6_band_15.png": {
       "bytes": 87359,
-      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Enlightenment-Squad--rogue_6_band_15.png",
+      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Civilization-Advancement-Squad--rogue_6_band_15.png",
       "sha256": "e08bd0a063a86abc94578c6605f06b7f4b283fd4b61d58b9d20d795316a4beb4",
       "source": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn/ui/rogueliketopic/topics/rogue_6/init/initreliciconpic/rogue_6_band_15.png"
     },
@@ -10611,13 +10632,13 @@
     },
     "is/squad/rogue_6_band_19.png": {
       "bytes": 86799,
-      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Multilateral-Trade-Squad--rogue_6_band_19.png",
+      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Supertrader-Squad--rogue_6_band_19.png",
       "sha256": "3deb31f3a3644af856ac45ba7d6c0bcb0b7ae6b204d1662635dcc7fedcb04166",
       "source": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn/ui/rogueliketopic/topics/rogue_6/init/initreliciconpic/rogue_6_band_19.png"
     },
     "is/squad/rogue_6_band_21.png": {
       "bytes": 87907,
-      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Geological-Survey-Squad--rogue_6_band_21.png",
+      "path": "integrated-strategies/IS7-The-Black-Flow-of-the-Drowning-Seeke/squads/Geological-Investigation-Squad--rogue_6_band_21.png",
       "sha256": "8033986b53c92363588021cd74947e03b7fe1c426a1a86ffa910613e711b890d",
       "source": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn/ui/rogueliketopic/topics/rogue_6/init/initreliciconpic/rogue_6_band_21.png"
     },
@@ -11110,6 +11131,13 @@
       "path": "operators/Amiya (Caster)/portrait_fresh_fastener.png",
       "sha256": "25b4ca5aa62b2b537802b4ecd52afd2928d554db4586d895d0250cac47c26084",
       "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/portrait/char_002_amiya_epoque%234.png"
+    },
+    "portrait/char_002_amiya_sale#21.png": {
+      "bytes": 125953,
+      "gitBlob": "ec0de717fd9d82252fae14b065a818a1a273a21a",
+      "path": "operators/Amiya (Caster)/portrait_rippling_moonlight.png",
+      "sha256": "a522f917efcc1c85d295ce6189cf54f6d506f2faf324654fa152ee98356a219a",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/portrait/char_002_amiya_sale%2321.png"
     },
     "portrait/char_002_amiya_test#1.png": {
       "bytes": 124425,
@@ -18195,6 +18223,13 @@
       "sha256": "0c35ac7c9cb9b84d7df946741d42cf1aadef0ab2a3e31c50843838645e2e279f",
       "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/portrait/char_4132_ascln_iteration%234.png"
     },
+    "portrait/char_4132_ascln_sale#21.png": {
+      "bytes": 120356,
+      "gitBlob": "637a0632c3dfe79aa043d0efb18574f2883d040a",
+      "path": "operators/Ascalon/portrait_upon_pavilions_of_jade.png",
+      "sha256": "af8302973251b62702db05b0fa848ae3dd7ec6847fe9daa30f7dd35c4548d6b3",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/portrait/char_4132_ascln_sale%2321.png"
+    },
     "portrait/char_4133_logos_1.png": {
       "bytes": 128384,
       "gitBlob": "f985e8733c7b8085be75e3683ed5bdbe0de59305",
@@ -18215,6 +18250,13 @@
       "path": "operators/Logos/portrait_radiant_serenity.png",
       "sha256": "5dc80e4bef51485bb2f971122912d9bce5017c303bf580dad7997036db3315bb",
       "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/portrait/char_4133_logos_ambienceSynesthesia%236.png"
+    },
+    "portrait/char_4133_logos_sale#21.png": {
+      "bytes": 127830,
+      "gitBlob": "ce154bac3fa7713a289eba0a011fec52fc9c01f9",
+      "path": "operators/Logos/portrait_under_wings_of_shadow.png",
+      "sha256": "95fa9fb47421ab74c5b800f570ee2b81860cfc4a1fa75d06fd09fb23c0a86c0a",
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/portrait/char_4133_logos_sale%2321.png"
     },
     "portrait/char_4134_cetsyr_1.png": {
       "bytes": 128558,
@@ -19094,9 +19136,9 @@
     "portrait/char_4198_christ_epoque#56.png": {
       "bytes": 115950,
       "gitBlob": "eb5619ac6fbe45cbd93dfc758eeeaa69f1d1d73e",
-      "path": "operators/Miss.Christine/portrait_底绒舞会.png",
+      "path": "operators/Miss.Christine/portrait_the_underfur_soirée.png",
       "sha256": "52c8151ee429589c72646ba4756ecfa49a75bf66b9d15f82e745381afcf271a8",
-      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/37fea2c1be8dc6a6d0fbcccd2bc955e8f2871fa4/portrait/char_4198_christ_epoque%2356.png"
+      "source": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/61bc47600fdf5c199bea586ac45f1526d4b9048f/portrait/char_4198_christ_epoque%2356.png"
     },
     "portrait/char_4199_makiri_1.png": {
       "bytes": 135564,
@@ -22781,8 +22823,8 @@
       "source": "https://raw.githubusercontent.com/PuppiizSunniiz/Arknight-Images/4961c15bf19425da7924bea45c81ae255499f2af/ui/subclass/sub_watchman_icon.png"
     }
   },
-  "manifestId": "sha256:f90dc51641b1cdf8f9fb3d3267648bb250c23734a5d3dae0a1df4d5a7f5b7b0f",
-  "publishedAt": "2026-12-18T06:35:10.282Z",
+  "manifestId": "sha256:775f983b7b4ae1ad8a4b6826dc3925819416070f988c00c6592831cb7ef4b72f",
+  "publishedAt": "2026-12-24T02:35:38.660Z",
   "schemaVersion": 1,
   "variants": {
     "avatar/char_003_kalts_sale#14.png": [

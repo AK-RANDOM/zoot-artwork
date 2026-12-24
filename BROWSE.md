@@ -7,7 +7,7 @@ Operator folders use in-game names. Defaults use e0/e1/e2; skins use lowercase n
 | [account-avatars](account-avatars/) | 205 |
 | [app-assets](app-assets/) | 162 |
 | [integrated-strategies](integrated-strategies/) | 159 |
-| [operators](operators/) | 2785 |
+| [operators](operators/) | 2791 |
 | [ui](ui/) | 128 |
 
 ## Operators
@@ -26,7 +26,7 @@ Operator folders use in-game names. Defaults use e0/e1/e2; skins use lowercase n
 | [Alanna](operators/Alanna/) | 6 |
 | [Almond](operators/Almond/) | 6 |
 | [Ambriel](operators/Ambriel/) | 6 |
-| [Amiya (Caster)](operators/Amiya%20(Caster)/) | 12 |
+| [Amiya (Caster)](operators/Amiya%20(Caster)/) | 14 |
 | [Amiya (Guard)](operators/Amiya%20(Guard)/) | 8 |
 | [Amiya (Medic)](operators/Amiya%20(Medic)/) | 4 |
 | [Andreana](operators/Andreana/) | 6 |
@@ -40,7 +40,7 @@ Operator folders use in-game names. Defaults use e0/e1/e2; skins use lowercase n
 | [Arene](operators/Arene/) | 8 |
 | [Aroma](operators/Aroma/) | 6 |
 | [Asbestos](operators/Asbestos/) | 6 |
-| [Ascalon](operators/Ascalon/) | 6 |
+| [Ascalon](operators/Ascalon/) | 8 |
 | [Ash](operators/Ash/) | 6 |
 | [Ashlock](operators/Ashlock/) | 6 |
 | [Astesia](operators/Astesia/) | 10 |
@@ -234,7 +234,7 @@ Operator folders use in-game names. Defaults use e0/e1/e2; skins use lowercase n
 | [Lin](operators/Lin/) | 10 |
 | [Ling](operators/Ling/) | 10 |
 | [Liskarm](operators/Liskarm/) | 8 |
-| [Logos](operators/Logos/) | 6 |
+| [Logos](operators/Logos/) | 8 |
 | [Lucilla](operators/Lucilla/) | 6 |
 | [Lumen](operators/Lumen/) | 8 |
 | [Lunacub](operators/Lunacub/) | 6 |
