@@ -5,7 +5,7 @@ Operator folders use in-game names. Defaults use e0/e1/e2; skins use lowercase n
 | Collection | Image references |
 | --- | ---: |
 | [account-avatars](account-avatars/) | 205 |
-| [app-assets](app-assets/) | 162 |
+| [app-assets](app-assets/) | 163 |
 | [integrated-strategies](integrated-strategies/) | 159 |
 | [operators](operators/) | 2791 |
 | [ui](ui/) | 128 |

@@ -228,6 +228,12 @@
     "source": "src/renderer/src/assets/hope.webp"
   },
   {
+    "path": "is-opening.png",
+    "sha256": "2c11cc759670d9080bf16b278f202aaf2106c85a5e5918627601575025562033",
+    "bytes": 891,
+    "source": "src/renderer/src/assets/is-opening.png"
+  },
+  {
     "path": "maps/a001_ex04.webp",
     "sha256": "173c0ccd4410b4f728b9467d8422325828037c8a8ccd2d797c64123b52be1248",
     "bytes": 26922,
