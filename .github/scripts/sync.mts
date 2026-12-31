@@ -1,3 +1,7 @@
+import {
+  dispatcherSources,
+  temporaryRecruitIds,
+} from "./dispatcher-sources.mts";
 import { operatorLayout } from "./operator-layout.mts";
 import * as fs from "node:fs/promises";
 import { join, resolve, dirname } from "node:path";
@@ -10,9 +14,8 @@ const option = (key: string, fallback?: string) =>
   args.includes(key) ? args[args.indexOf(key) + 1] : fallback;
 const store = resolve(option("--store", ".")!);
 const appRoot = resolve(option("--app", ".")!);
-const { validArtworkPng } = await import(
-  pathToFileURL(join(appRoot, "src/shared/artworkDownload.ts")).href
-);
+const sources = dispatcherSources(appRoot);
+const { validArtworkPng } = await import(pathToFileURL(sources.download).href);
 const sha256 = (bytes: Uint8Array | string) =>
   createHash("sha256").update(bytes).digest("hex");
 function canonical(value: unknown): string {
@@ -136,7 +139,7 @@ const oldRoot =
 const newRoot =
   "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/727b9742c9f09db96e5365edfda5188752a8ab5e/assets/dyn";
 const catalog = JSON.parse(
-  await fs.readFile(join(appRoot, "src/shared/isOpeningCatalog.json"), "utf8"),
+  await fs.readFile(sources.catalog, "utf8"),
 ) as Array<{
   id: string;
   name: string;
@@ -174,13 +177,8 @@ for (const theme of catalog) {
     });
 }
 // Only temporary recruits actually used by opening recruitment.
-const registry = await fs.readFile(
-  join(appRoot, "src/shared/isOpeningTemporaryOperators.ts"),
-  "utf8",
-);
-const ids = [
-  ...registry.matchAll(/^\s*\['(char_[a-z0-9_]+)',[^\n]+, 3\],/gm),
-].map((match) => match[1]);
+const registry = await fs.readFile(sources.registry, "utf8");
+const ids = temporaryRecruitIds(registry);
 for (const id of ids)
   for (const kind of ["avatar", "portrait"])
     jobs.push({
@@ -200,10 +198,7 @@ try {
     ),
   );
 } catch {
-  const pin = await fs.readFile(
-    join(appRoot, "src/shared/dataPackagePin.ts"),
-    "utf8",
-  );
+  const pin = await fs.readFile(sources.pin, "utf8");
   const digest = pin.match(/packageId: 'sha256:([a-f0-9]{64})'/)?.[1];
   const hash = pin.match(/artifactSha256: '([a-f0-9]{64})'/)?.[1];
   if (!digest || !hash)
@@ -233,7 +228,7 @@ const operators = new Map<string, any>(
 );
 const operatorFolder = (id: string) => operators.get(id)!.name;
 const { operatorAvatarSourceFilename } = await import(
-  pathToFileURL(join(appRoot, "src/shared/operatorAvatar.ts")).href
+  pathToFileURL(sources.avatar).href
 );
 const revision = dataset.sources.gamedataCnCommit;
 if (!/^[a-f0-9]{40}$/.test(revision)) throw new Error("Unpinned skin source");
@@ -248,7 +243,7 @@ const layout = operatorLayout(
   operatorAvatarSourceFilename,
 );
 const { CLASS_ICON_FILES, subclassIconFile, factionIconFile } = await import(
-  pathToFileURL(join(appRoot, "src/shared/operatorAssets.ts")).href
+  pathToFileURL(sources.icons).href
 );
 const icons = new Set<string>([
   ...Object.values(CLASS_ICON_FILES).map((file) => "class-icons/" + file),
